@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Murph+ — A Murph tracker for iPhone and Apple Watch</title>
+<meta name="description" content="Murph+ times every part of the Murph workout on iPhone and Apple Watch, keeps an honest log of every attempt, and predicts your next finish time from your own fatigue curve.">
+<meta name="theme-color" content="#08080A">
+<meta property="og:title" content="Murph+">
+<meta property="og:description" content="1 mile run, 100 pull-ups, 200 push-ups, 300 squats, 1 mile run. Timed on your wrist, logged on your phone.">
+<meta property="og:image" content="/ds/assets/app-icon-1024.png">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary">
+<link rel="icon" type="image/png" href="/ds/assets/app-icon-60.png">
+<link rel="apple-touch-icon" href="/ds/assets/app-icon-180.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="/ds/styles.css">
+<link rel="stylesheet" href="/site.css">
+</head>
+<body>
+
+<header class="site-head">
+  <div class="wrap">
+    <a class="wordmark" href="/" aria-label="Murph+ home">Murph<b>+</b></a>
+    <nav class="nav" aria-label="Main">
+      <a class="only-wide" href="#how">How it works</a>
+      <a class="only-wide" href="#watch">Watch</a>
+      <a class="only-wide" href="#predict">Prediction</a>
+      <a href="/privacy/">Privacy</a>
+      <a href="/support/">Support</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <span class="badge live"><span class="dot"></span>Coming soon to the App Store</span>
+      <h1 class="display d-hero">Every<br>Murph,<br><span class="accent">logged.</span></h1>
+      <p class="lede">Murph+ times the whole workout on iPhone and Apple Watch, one tap per round. It keeps a record of every attempt that can't be edited after the fact, and predicts your next finish time from your own fatigue curve.</p>
+      <div class="hero-ctas">
+        <a class="btn btn-primary btn-lg" href="mailto:support@projectnemeth.com?subject=Murph%2B%20launch">Notify me</a>
+        <a class="btn btn-secondary btn-lg" href="#how">How it works</a>
+      </div>
+      <p class="small">iPhone and Apple Watch. No account, no ads, no data collected.</p>
+    </div>
+
+    <div class="hero-phone" aria-label="Illustration of the Murph+ live session screen, mid-workout">
+      <div class="phone">
+        <div class="notch"></div>
+        <div class="screen">
+          <div class="navbar"><span class="title">Live session</span><span class="micro">Sample</span></div>
+          <div class="pad" style="display:flex;gap:8px;flex-wrap:wrap">
+            <span class="badge live"><span class="dot tick"></span>Rounds</span>
+            <span class="badge vest">20 lb vest</span>
+            <span class="badge">20 rounds</span>
+          </div>
+          <div class="pad" style="padding-top:22px;padding-bottom:18px">
+            <div class="clock"><span class="lbl"><span class="dot"></span>Elapsed</span><span class="t" id="hero-clock">27:14</span></div>
+          </div>
+          <div class="hazard"></div>
+          <div class="pad" style="padding-top:22px;padding-bottom:20px;display:flex;flex-direction:column;gap:22px">
+            <div class="rc">
+              <span class="micro">Round</span>
+              <span class="row"><span class="cur">13</span><span class="of">/ 20</span></span>
+              <span class="bar" aria-hidden="true">
+                <span class="d"></span><span class="d"></span><span class="d"></span><span class="d"></span><span class="d"></span><span class="d"></span><span class="d"></span><span class="d"></span><span class="d"></span><span class="d"></span><span class="d"></span><span class="d"></span><span class="c"></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+              </span>
+              <span class="small" style="color:var(--text-secondary)">5 pull-ups · 10 push-ups · 15 squats</span>
+            </div>
+            <div>
+              <div class="sh">Logged</div>
+              <div class="srow"><span class="l">Run 1</span><span class="track"><i class="a" style="width:100%"></i></span><span class="v">8:12</span></div>
+            </div>
+          </div>
+          <div class="dock">
+            <span class="btn btn-primary btn-lg btn-full" aria-hidden="true"><span class="ic ic-repeat"></span>Round done</span>
+            <span class="btn btn-danger btn-full" aria-hidden="true">Abandon</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="wrap">
+    <div class="wod" aria-label="The Murph workout">
+      <div><span class="micro">Run 1</span><span class="n">1.00<small>mi</small></span></div>
+      <div><span class="micro">Pull-ups</span><span class="n">100</span></div>
+      <div><span class="micro">Push-ups</span><span class="n">200</span></div>
+      <div><span class="micro">Air squats</span><span class="n">300</span></div>
+      <div><span class="micro">Run 2</span><span class="n">1.00<small>mi</small></span></div>
+    </div>
+    <div class="wod-foot"><span class="micro">Traditionally in a 20 lb vest</span><span class="micro">Partition the middle however you train it</span></div>
+  </div>
+</section>
+
+<!-- HOW IT WORKS -->
+<section id="how">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="micro">01 · The live session</span>
+      <h2 class="d-1">One button.<br>Always the next one.</h2>
+      <p class="lede">The screen rebuilds itself around where you are in the workout. There is never more than one thing to press, and it sits at the bottom of the screen where your thumb finds it with your heart rate at 170.</p>
+    </div>
+
+    <div class="phases">
+      <div class="card phase">
+        <span class="k">Phase 1</span>
+        <h3 class="d-3">Run 1</h3>
+        <p class="body">One clock runs from your first tap to your last. Outdoors, GPS measures distance and pace.</p>
+        <span class="act"><span class="ic ic-foot"></span>Finish run 1</span>
+      </div>
+      <div class="card phase">
+        <span class="k">Phase 2 · ×N</span>
+        <h3 class="d-3">Rounds</h3>
+        <p class="body">One tap per round, not per rep. The app shows the reps due this round and logs the timestamp.</p>
+        <span class="act"><span class="ic ic-repeat"></span>Round done</span>
+      </div>
+      <div class="card phase">
+        <span class="k">Phase 3</span>
+        <h3 class="d-3">Run 2</h3>
+        <p class="body">The way back. Split recorded separately so you can see what the middle cost you.</p>
+        <span class="act"><span class="ic ic-flag"></span>Finish run 2</span>
+      </div>
+      <div class="card phase">
+        <span class="k">Done</span>
+        <h3 class="d-3">Logged</h3>
+        <p class="body">Total time, both run splits and every round go into your history.</p>
+        <span class="act"><span class="ic ic-check"></span>Done</span>
+      </div>
+    </div>
+
+    <ul class="feats" style="margin-top:var(--space-10)">
+      <li><span class="ic ic-timer"></span><div><strong>Survives a dead app</strong><p>Session state is saved as you go and the clock is rebuilt from the start time. If the app is killed mid-workout, it offers to resume or abandon when you reopen it.</p></div></li>
+      <li><span class="ic ic-flag"></span><div><strong>Pause when you have to</strong><p>Paused time is kept out of your splits, so a phone call at round 9 doesn't wreck your round paces.</p></div></li>
+      <li><span class="ic ic-check"></span><div><strong>Abandoning isn't deleting</strong><p>A session you stop early stays in your history, flagged incomplete.</p></div></li>
+    </ul>
+  </div>
+</section>
+
+<!-- TEMPLATES -->
+<section id="templates">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="micro">02 · Templates</span>
+      <h2 class="d-1">Straight sets,<br>Cindy, or your own.</h2>
+      <p class="lede">Four starters ship with the app. Change the run distance, the rep totals or the rounds and save it as your own. Reps per round are worked out for you.</p>
+    </div>
+
+    <div class="tpls">
+      <div class="card tpl">
+        <span class="name">Full Murph (Straight Sets)</span>
+        <dl><dt>Runs</dt><dd>1.00 mi each</dd><dt>Reps</dt><dd>100 · 200 · 300</dd><dt>Rounds</dt><dd>1</dd></dl>
+        <span class="per">All pull-ups, then push-ups, then squats.</span>
+      </div>
+      <div class="card tpl">
+        <span class="name">Full Murph (Cindy-Style)</span>
+        <dl><dt>Runs</dt><dd>1.00 mi each</dd><dt>Reps</dt><dd>100 · 200 · 300</dd><dt>Rounds</dt><dd>20</dd></dl>
+        <span class="per">5 pull-ups · 10 push-ups · 15 squats per round</span>
+      </div>
+      <div class="card tpl">
+        <span class="name">Half Murph</span>
+        <dl><dt>Runs</dt><dd>0.50 mi each</dd><dt>Reps</dt><dd>50 · 100 · 150</dd><dt>Rounds</dt><dd>10</dd></dl>
+        <span class="per">5 pull-ups · 10 push-ups · 15 squats per round</span>
+      </div>
+      <div class="card tpl">
+        <span class="name">Mini Murph</span>
+        <dl><dt>Runs</dt><dd>0.25 mi each</dd><dt>Reps</dt><dd>25 · 50 · 75</dd><dt>Rounds</dt><dd>5</dd></dl>
+        <span class="per">5 pull-ups · 10 push-ups · 15 squats per round</span>
+      </div>
+    </div>
+
+    <div class="banner" style="margin-top:var(--space-6);max-width:640px">
+      <span>Too many rounds to divide these reps: each exercise needs at least one rep per round. Lower the rounds or raise the reps.</span>
+    </div>
+    <p class="small" style="margin-top:var(--space-3)">The template editor tells you which numbers conflict and what to change.</p>
+  </div>
+</section>
+
+<!-- WATCH -->
+<section id="watch">
+  <div class="wrap split flip">
+    <div>
+      <div class="sec-head" style="margin-bottom:var(--space-8)">
+        <span class="micro">03 · Apple Watch</span>
+        <h2 class="d-1">Hands on the bar.<br>Taps on the wrist.</h2>
+        <p class="lede">Your hands are on a pull-up bar and then on the floor. Tapping a phone twenty times is the wrong tool for that. On Apple Watch, a round is one tap.</p>
+      </div>
+      <ul class="feats">
+        <li><span class="ic ic-repeat"></span><div><strong>Run the whole session from the Watch</strong><p>Start runs, log rounds, pause or abandon. The Watch keeps the session; nothing is lost if your phone is in a bag across the gym.</p></div></li>
+        <li><span class="ic ic-timer"></span><div><strong>Heart rate per round and per run</strong><p>Stored with the session. It stays on your iPhone and in Apple Health and never goes to iCloud.</p></div></li>
+        <li><span class="ic ic-foot"></span><div><strong>GPS distance and pace</strong><p>Choose Outdoor for live distance on both runs. Choose Indoor and location isn't used at all.</p></div></li>
+        <li><span class="ic ic-check"></span><div><strong>Counts toward your Activity rings</strong><p>The finished workout is saved to Apple Health. Meanwhile your phone shows a live, read-only view of the session.</p></div></li>
+      </ul>
+    </div>
+    <div class="devices" aria-label="Illustration of Murph+ on Apple Watch">
+      <div>
+        <div class="watch">
+          <span class="badge live" style="align-self:flex-start"><span class="dot tick"></span>Rounds</span>
+          <span class="t" id="watch-clock">27:14</span>
+          <div class="meta"><span>Round 13 / 20</span><span>152 BPM</span></div>
+          <span class="btnw">Round done</span>
+        </div>
+        <p class="micro" style="text-align:center;margin-top:var(--space-4)">Sample session</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- HISTORY -->
+<section id="history">
+  <div class="wrap split">
+    <div>
+      <div class="sec-head" style="margin-bottom:var(--space-8)">
+        <span class="micro">04 · History</span>
+        <h2 class="d-1">A log you<br>can trust.</h2>
+        <p class="lede">Every attempt, newest first: total time, template, vest weight and whether you finished. Your personal best, your most recent time, and the trend against your last attempt sit at the top.</p>
+      </div>
+      <ul class="feats">
+        <li><span class="ic ic-cal"></span><div><strong>Calendar view</strong><p>A month grid of attempts. Filled marker for a finish, hollow for an abandoned session.</p></div></li>
+        <li><span class="ic ic-dumb"></span><div><strong>Round-by-round detail</strong><p>Both run splits and every round's time, so you can see exactly where you slowed down.</p></div></li>
+        <li><span class="ic ic-check"></span><div><strong>Times can't be edited</strong><p>You can delete a session logged by mistake. You can't change a time after the fact.</p></div></li>
+      </ul>
+    </div>
+
+    <div class="card" style="padding:0" aria-label="Illustration of the History tab">
+      <div style="padding:var(--space-5) var(--space-4) var(--space-4);display:flex;flex-direction:column;gap:var(--space-5)">
+        <div style="display:flex;justify-content:space-between;align-items:center"><h3 class="d-3">History</h3><span class="micro">Sample</span></div>
+        <div class="stats">
+          <div class="stat"><span class="micro">Best</span><span class="v">46:58</span></div>
+          <div class="stat"><span class="micro">Last</span><span class="v">46:58</span></div>
+          <div class="stat"><span class="micro">Trend</span><span class="v">↓ 1:12</span><span class="dl">vs last</span></div>
+        </div>
+      </div>
+      <div style="border-top:var(--border-hair) solid var(--line-hairline)">
+        <div class="sess"><span class="bar"></span><span class="mid"><span class="name">Full Murph (Cindy-Style)</span><span class="meta"><span class="micro">Dec 12</span><span class="badge vest">20 lb</span><span class="badge pr">PR</span></span></span><span class="time">46:58</span></div>
+        <div class="sess"><span class="bar"></span><span class="mid"><span class="name">Full Murph (Cindy-Style)</span><span class="meta"><span class="micro">Nov 28</span><span class="badge vest">20 lb</span></span></span><span class="time">48:10</span></div>
+        <div class="sess"><span class="bar ab"></span><span class="mid"><span class="name">Half Murph</span><span class="meta"><span class="micro">Nov 21</span></span></span><span class="badge abandoned">Abandoned</span></div>
+      </div>
+      <div style="padding:var(--space-5) var(--space-4)">
+        <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:var(--space-3)"><span class="micro" style="color:var(--text-primary)">December 2026</span></div>
+        <div class="cal" aria-hidden="true">
+          <span class="h">S</span><span class="h">M</span><span class="h">T</span><span class="h">W</span><span class="h">T</span><span class="h">F</span><span class="h">S</span>
+          <span class="c out"><b>29</b><i></i></span><span class="c out"><b>30</b><i></i></span>
+          <span class="c"><b>1</b><i></i></span><span class="c"><b>2</b><i></i></span><span class="c"><b>3</b><i></i></span><span class="c done"><b>4</b><i></i></span><span class="c"><b>5</b><i></i></span>
+          <span class="c"><b>6</b><i></i></span><span class="c"><b>7</b><i></i></span><span class="c"><b>8</b><i></i></span><span class="c ab"><b>9</b><i></i></span><span class="c"><b>10</b><i></i></span><span class="c"><b>11</b><i></i></span><span class="c done"><b>12</b><i></i></span>
+          <span class="c"><b>13</b><i></i></span><span class="c"><b>14</b><i></i></span><span class="c"><b>15</b><i></i></span><span class="c"><b>16</b><i></i></span><span class="c"><b>17</b><i></i></span><span class="c today"><b>18</b><i></i></span><span class="c"><b>19</b><i></i></span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PREDICTION -->
+<section id="predict">
+  <div class="wrap split flip">
+    <div>
+      <div class="sec-head" style="margin-bottom:var(--space-8)">
+        <span class="micro">05 · Prediction</span>
+        <h2 class="d-1">Your next time,<br>from your last one.</h2>
+        <p class="lede">Pick any finished session and any template. Murph+ fits a line to your seconds-per-rep as the reps pile up, so the prediction carries your own fatigue, not a flat average. Run 1 and run 2 are each predicted from your own pace on that run.</p>
+      </div>
+      <div class="formula" role="img" aria-label="Formula: seconds per rep equals a plus b times cumulative reps; predicted work time equals a times reps plus b times reps squared over two">
+        <b>secPerRep</b> = a + b × cumulativeReps<br>
+        <b>workTime</b>&nbsp; = a × reps + b × reps² ÷ 2<br>
+        <b>total</b>&nbsp;&nbsp;&nbsp;&nbsp; = run 1 + workTime + run 2
+      </div>
+      <ul class="feats" style="margin-top:var(--space-8)">
+        <li><span class="ic ic-trend"></span><div><strong>Honest about its basis</strong><p>Three or more rounds gives a fatigue curve. A straight-sets session falls back to a flat average pace, and the app says so.</p></div></li>
+        <li><span class="ic ic-dumb"></span><div><strong>Vest and no-vest are never mixed</strong><p>A prediction only uses a session with the same vest status. If you have none, you get no prediction rather than a guess.</p></div></li>
+      </ul>
+    </div>
+
+    <div style="display:flex;flex-direction:column;gap:var(--gap-stack);max-width:440px;width:100%;justify-self:center" aria-label="Illustration of a prediction on the session detail screen">
+      <div class="card">
+        <div style="display:flex;justify-content:space-between;align-items:flex-end">
+          <div class="clock"><span class="lbl" style="color:var(--text-muted)">Source · Dec 12</span><span class="t" style="font-size:36px">46:58</span></div>
+          <div class="stat" style="align-items:flex-end"><span class="micro">Reps</span><span class="v">600</span></div>
+        </div>
+      </div>
+      <div class="card">
+        <span class="micro">Predict another distance</span>
+        <div style="margin-top:var(--space-3);height:44px;border:var(--border-strong) solid var(--line-strong);border-radius:var(--radius-sm);display:flex;align-items:center;justify-content:space-between;padding:0 var(--space-3);font:var(--type-label)">Half Murph<span class="micro">Change</span></div>
+      </div>
+      <div class="card accent">
+        <span class="micro">Predicted time · sample</span>
+        <div class="pred-big">22:03</div>
+      </div>
+      <div class="banner info">Based on this session's fatigue curve.</div>
+      <div class="banner info">Assumes the same vest status as this session: 20 lbs.</div>
+    </div>
+  </div>
+</section>
+
+<!-- PRIVACY -->
+<section id="privacy">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="micro">06 · Privacy</span>
+      <h2 class="d-1">Data not<br>collected.</h2>
+      <p class="lede">Murph+ has no accounts, no servers, no analytics and no ads. Your workouts stay on your devices and, if you use iCloud, in your own private iCloud database, which only you can see.</p>
+    </div>
+    <div class="privacy-grid">
+      <div><span class="big">0</span><span class="micro">Accounts</span><p class="small">Nothing to sign up for.</p></div>
+      <div><span class="big">0</span><span class="micro">Servers</span><p class="small">The app makes no network calls of its own.</p></div>
+      <div><span class="big">0</span><span class="micro">Trackers</span><p class="small">No analytics, ads or crash-reporting SDKs.</p></div>
+      <div><span class="big">Yours</span><span class="micro">iCloud</span><p class="small">History syncs through your private database. Heart rate never does.</p></div>
+    </div>
+    <p style="margin-top:var(--space-6)"><a class="btn btn-secondary" href="/privacy/">Read the privacy policy</a></p>
+  </div>
+</section>
+
+<!-- CLOSER -->
+<section class="closer">
+  <div class="hazard" style="margin-bottom:var(--space-16)"></div>
+  <div class="wrap">
+    <span class="micro accent">Coming soon to the App Store</span>
+    <h2 class="display d-hero" style="font-size:clamp(48px,9vw,120px)">Next attempt<br>starts here.</h2>
+    <p class="lede">Email to hear when Murph+ is on the App Store. One message, at launch.</p>
+    <div class="hero-ctas">
+      <a class="btn btn-primary btn-lg" href="mailto:support@projectnemeth.com?subject=Murph%2B%20launch">Notify me</a>
+      <a class="btn btn-secondary btn-lg" href="/support/">Support</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <div style="display:flex;flex-direction:column;gap:var(--space-3);max-width:420px">
+      <a class="wordmark" href="/">Murph<b>+</b></a>
+      <p class="small">Murph+ is a workout tracker, not a medical device. Heart rate, distance and predicted times are estimates. Talk to a doctor before starting a demanding exercise program.</p>
+      <p class="small">© 2026 Andrew Nemeth</p>
+    </div>
+    <nav aria-label="Footer">
+      <a href="/privacy/">Privacy policy</a>
+      <a href="/support/">Support</a>
+      <a href="mailto:support@projectnemeth.com">Contact</a>
+    </nav>
+  </div>
+</footer>
+
+<script>
+/* The only thing that moves: the sample clocks tick, as they would mid-workout. */
+(function () {
+  if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  var start = 27 * 60 + 14, t0 = Date.now();
+  var els = [document.getElementById('hero-clock'), document.getElementById('watch-clock')];
+  function pad(v) { return String(v).padStart(2, '0'); }
+  setInterval(function () {
+    var s = start + Math.floor((Date.now() - t0) / 1000);
+    var txt = pad(Math.floor(s / 60)) + ':' + pad(s % 60);
+    els.forEach(function (el) { if (el) el.textContent = txt; });
+  }, 1000);
+})();
+</script>
+</body>
+</html>

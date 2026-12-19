@@ -1,0 +1,20 @@
+:root{
+--radius-none:0px;
+--radius-sm:4px;      /* chips, inputs */
+--radius-md:8px;      /* cards */
+--radius-lg:14px;     /* sheets, big panels */
+--radius-pill:999px;  /* primary buttons, segmented control */
+
+--border-hair:1px;
+--border-strong:2px;
+
+/* hard offset shadows — screenprint, not soft UI */
+--shadow-stamp:3px 3px 0 var(--ink-1000);
+--shadow-stamp-accent:3px 3px 0 var(--hazard-600);
+--shadow-lift:0 8px 24px rgba(0,0,0,.55);
+--shadow-none:none;
+
+/* diagonal hazard tape used on section rules and empty states */
+--pattern-hazard:repeating-linear-gradient(135deg,var(--hazard-500) 0 8px,var(--ink-1000) 8px 16px);
+--pattern-chalk:repeating-linear-gradient(135deg,rgba(245,242,234,.08) 0 6px,transparent 6px 12px); /* @kind other */
+}

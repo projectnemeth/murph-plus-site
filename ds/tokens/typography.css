@@ -1,0 +1,27 @@
+:root{
+--font-display:"Archivo Black","Arial Black",system-ui,sans-serif;
+--font-body:"DM Sans",system-ui,-apple-system,sans-serif;
+--font-mono:"Martian Mono",ui-monospace,"SF Mono",Menlo,monospace;
+
+/* display: poster-weight, always uppercase, negative tracking */
+--type-display-1:800 64px/0.9 var(--font-display);
+--type-display-2:800 44px/0.92 var(--font-display);
+--type-display-3:800 30px/0.95 var(--font-display);
+--type-title:800 22px/1.1 var(--font-display);
+
+/* body */
+--type-body-lg:400 17px/1.45 var(--font-body);
+--type-body:400 15px/1.5 var(--font-body);
+--type-body-sm:400 13px/1.45 var(--font-body);
+--type-label:600 14px/1.2 var(--font-body);
+
+/* mono: numerals, splits, micro-labels */
+--type-clock:800 56px/1 var(--font-mono);
+--type-metric:600 22px/1 var(--font-mono);
+--type-micro:600 10px/1.2 var(--font-mono);
+--type-tag:800 11px/1 var(--font-mono);
+
+--tracking-display:-0.02em;
+--tracking-micro:0.14em;
+--tracking-tag:0.08em;
+}

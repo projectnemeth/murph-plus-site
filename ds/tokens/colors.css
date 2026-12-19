@@ -1,0 +1,45 @@
+:root{
+/* --- base: ink & bone --------------------------------------------------- */
+--ink-1000:#08080A;--ink-900:#0E0E11;--ink-800:#16161A;--ink-700:#1F1F25;--ink-600:#2C2C34;--ink-500:#3D3D47;
+--ash-400:#585863;--ash-300:#7A7A86;--ash-200:#A6A6B0;
+--bone-100:#F5F2EA;--bone-200:#E7E2D6;--bone-300:#D4CEBE;
+--white:#FFFFFF;
+
+/* --- brand accents ------------------------------------------------------ */
+--hazard-500:#FF5A1F;--hazard-600:#E04512;--hazard-400:#FF7B4D;--hazard-100:#FFE3D6;
+--lime-500:#C6F135;--lime-600:#A9D419;--lime-100:#EEFBC4;
+--dust-500:#F2C14E;--dust-600:#D8A32C;
+--blood-500:#E0343C;--blood-600:#BE212A;
+
+/* --- semantic: surfaces ------------------------------------------------- */
+--surface-page:var(--ink-1000);
+--surface-card:var(--ink-900);
+--surface-raised:var(--ink-800);
+--surface-sunken:#050506;
+--surface-inverse:var(--bone-100);
+--surface-accent:var(--hazard-500);
+
+/* --- semantic: text ----------------------------------------------------- */
+--text-primary:var(--bone-100);
+--text-secondary:var(--ash-200);
+--text-muted:var(--ash-300);
+--text-accent:var(--hazard-500);
+--text-on-accent:var(--ink-1000);
+--text-inverse:var(--ink-1000);
+
+/* --- semantic: lines ---------------------------------------------------- */
+--line-hairline:var(--ink-700);
+--line-strong:var(--ink-600);
+--line-accent:var(--hazard-500);
+--line-inverse:var(--ink-1000);
+
+/* --- semantic: status --------------------------------------------------- */
+--status-complete:var(--lime-500);
+--status-abandoned:var(--dust-500);
+--status-live:var(--hazard-500);
+--status-danger:var(--blood-500);
+--status-pr:var(--lime-500);
+
+/* --- focus -------------------------------------------------------------- */
+--focus-ring:var(--hazard-500);
+}

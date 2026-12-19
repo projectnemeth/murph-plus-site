@@ -1,0 +1,3 @@
+/* Murph+ webfonts. The source repo ships no fonts (stock SwiftUI / SF Pro),
+   so these are Google Fonts substitutions chosen for the brand. See readme.md. */
+@import url("https://fonts.googleapis.com/css2?family=Archivo+Black&family=DM+Sans:ital,opsz,wght@0,9..40,300..800;1,9..40,400..700&family=Martian+Mono:wght@400;600;800&display=swap");
