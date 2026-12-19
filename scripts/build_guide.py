@@ -118,6 +118,17 @@ page = f"""<!DOCTYPE html>
     </nav>
   </div>
 </footer>
+<script>
+/* Web fonts load after the browser jumps to a #link, which shifts the page.
+   Jump again once they're in, and open a FAQ answer the link points at. */
+(function () {{
+  if (!location.hash) return;
+  var el = document.getElementById(decodeURIComponent(location.hash.slice(1)));
+  if (!el) return;
+  if (el.tagName === "DETAILS") el.open = true;
+  document.fonts.ready.then(function () {{ el.scrollIntoView(); }});
+}})();
+</script>
 </body>
 </html>
 """
