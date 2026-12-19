@@ -1,7 +1,7 @@
 # murph-plus-site
 
 Marketing site for **Murph+**, the Murph workout tracker for iPhone and Apple Watch.
-Plain static HTML and CSS, no build step. Hosted on Cloudflare Pages.
+Plain static HTML and CSS, no build step. Hosted on Cloudflare Pages at https://murphplus.com (www redirects to the bare domain).
 
 | Path | What it is |
 | --- | --- |
@@ -18,6 +18,10 @@ The privacy and support text mirrors `docs/app-store/privacy-policy.md` and
 
 Cloudflare Pages builds from `main`: no build command, output directory `/`.
 Every push to `main` goes live; other branches get preview URLs.
+
+## Email
+
+`support@murphplus.com` is a Cloudflare Email Routing forward to the owner's Gmail, which sends replies as that address.
 
 ## Local preview
 
