@@ -27,6 +27,7 @@ Everything starts on the **Start** tab.
     - **Acquiring GPS…**: still finding your position. Give it a moment outside with a clear view of the sky.
     - **Location access is off · the run distance isn't measured**: Murph+ doesn't have permission. Times are still recorded.
     - **Treadmill or track · the run distance isn't measured**: you picked Indoor.
+    - **GPS starts when you begin**: Murph+ will ask for location when you tap Begin.
 3. **Vest.** Turn on **Wearing a weighted vest** if you're wearing one and enter its weight. Leave the weight blank and it's recorded as 20 lbs.
 4. Tap **Begin**.
 
@@ -44,6 +45,8 @@ The live session screen always has one main button at the bottom, and it's alway
 You'll see **Logged to your history.** Tap **Done** to go back to the Start tab.
 
 The screen stays awake for the whole workout.
+
+**Run distance buzz.** Outdoors, your Apple Watch buzzes when you've covered the run distance, and the screen shows **Run complete**. Your iPhone buzzes too while Murph+ is on screen. Tap **End Run** when you're done.
 
 **Pause and resume.** Tap **Pause** under the main button. The clock stops and the main button is disabled until you tap **Resume**. Paused time isn't counted.
 
