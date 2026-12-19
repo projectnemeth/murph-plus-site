@@ -126,7 +126,9 @@ page = f"""<!DOCTYPE html>
   var el = document.getElementById(decodeURIComponent(location.hash.slice(1)));
   if (!el) return;
   if (el.tagName === "DETAILS") el.open = true;
-  document.fonts.ready.then(function () {{ el.scrollIntoView(); }});
+  function jump() {{ requestAnimationFrame(function () {{ el.scrollIntoView(); }}); }}
+  window.addEventListener("load", function () {{ document.fonts.ready.then(jump); }});
+  document.fonts.ready.then(jump);
 }})();
 </script>
 </body>
