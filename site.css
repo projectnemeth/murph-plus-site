@@ -250,3 +250,48 @@ section{padding:var(--space-16) 0;border-bottom:var(--border-hair) solid var(--l
 .doc .short p{margin:0;color:var(--text-primary)}
 .doc code{font-family:var(--font-mono);font-size:.85em;background:var(--surface-raised);padding:2px 6px;border-radius:var(--radius-sm);color:var(--text-primary)}
 .path{font-family:var(--font-mono);font-size:.85em;color:var(--text-primary)}
+
+/* ---- guide page --------------------------------------------------------- */
+.guide-hero{padding:var(--space-12) 0 var(--space-10);border-bottom:var(--border-hair) solid var(--line-hairline)}
+@media (min-width:960px){.guide-hero{padding:72px 0 var(--space-12)}}
+.guide-intro p{margin:0 0 var(--space-3)}
+.guide-intro p:last-child{margin:0}
+.guide-grid{display:grid;gap:var(--space-8);padding-top:var(--space-10);padding-bottom:var(--space-16)}
+@media (min-width:1000px){.guide-grid{grid-template-columns:240px minmax(0,1fr);gap:64px;padding-top:var(--space-12)}}
+.guide-toc{display:none}
+@media (min-width:1000px){.guide-toc{display:block;position:sticky;top:88px;align-self:start;max-height:calc(100vh - 110px);overflow:auto}}
+.guide-toc ol{list-style:none;margin:var(--space-4) 0 0;padding:0;border-top:var(--border-hair) solid var(--line-hairline)}
+.guide-toc a{display:flex;gap:var(--space-3);align-items:baseline;padding:10px 0;border-bottom:var(--border-hair) solid var(--line-hairline);font:var(--type-body-sm);color:var(--text-secondary);text-decoration:none;transition:color var(--dur-fast) var(--ease-snap)}
+.guide-toc a:hover{color:var(--text-primary)}
+.guide-toc a .mono{font:var(--type-micro);color:var(--text-muted);min-width:18px}
+.guide-main{max-width:760px;min-width:0}
+.g-sec{padding:0 0 var(--space-12);border-bottom:none;scroll-margin-top:84px}
+.g-sec+.g-sec{padding-top:var(--space-12);border-top:var(--border-hair) solid var(--line-hairline)}
+.g-head{display:flex;flex-direction:column;gap:var(--space-3);margin-bottom:var(--space-6)}
+.g-head .d-2{font-size:clamp(32px,4.4vw,44px)}
+.g-body p,.g-body li,.faq-a p,.faq-a li{font:var(--type-body-lg);color:var(--text-secondary)}
+.g-body p,.faq-a p{margin:0 0 var(--space-4)}
+.g-body strong,.faq-a strong{color:var(--text-primary);font-weight:600}
+.g-body a,.faq-a a,.g-end a:not(.btn){color:var(--text-accent);text-underline-offset:3px;text-decoration-thickness:1px}
+.g-body ul,.g-body ol{margin:0 0 var(--space-5);padding:0}
+.g-body ul{list-style:none}
+.g-body ul>li{position:relative;padding-left:22px;margin-bottom:var(--space-3)}
+.g-body ul>li::before{content:"";position:absolute;left:2px;top:.62em;width:8px;height:2px;background:var(--hazard-500)}
+.g-body ol{list-style:none;counter-reset:st}
+.g-body ol>li{counter-increment:st;position:relative;padding:var(--space-4) var(--space-4) var(--space-4) 60px;margin-bottom:var(--space-3);background:var(--surface-card);border:var(--border-hair) solid var(--line-hairline);border-radius:var(--radius-md)}
+.g-body ol>li::before{content:counter(st,decimal-leading-zero);position:absolute;left:var(--space-4);top:var(--space-4);font:var(--type-metric);font-size:18px;color:var(--text-accent);font-variant-numeric:tabular-nums}
+.g-body ol>li ul{margin:var(--space-3) 0 0}
+.g-body ol>li ul>li{font:var(--type-body);margin-bottom:var(--space-2)}
+.g-body li p{margin:0}
+.faq{border-top:var(--border-hair) solid var(--line-hairline)}
+.faq-item{border-bottom:var(--border-hair) solid var(--line-hairline);scroll-margin-top:84px}
+.faq-item summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:var(--space-4);padding:var(--space-5) 0;font:var(--type-label);font-size:17px;color:var(--text-primary);transition:color var(--dur-fast) var(--ease-snap)}
+.faq-item summary::-webkit-details-marker{display:none}
+.faq-item summary:hover{color:var(--hazard-400)}
+.faq-mark{position:relative;flex:0 0 auto;width:14px;height:14px}
+.faq-mark::before,.faq-mark::after{content:"";position:absolute;left:0;top:6px;width:14px;height:2px;background:var(--hazard-500);transition:transform var(--dur-fast) var(--ease-snap)}
+.faq-mark::after{transform:rotate(90deg)}
+.faq-item[open] .faq-mark::after{transform:rotate(0)}
+.faq-a{padding:0 0 var(--space-5)}
+.faq-a p:last-child{margin-bottom:0}
+.g-end{margin-top:var(--space-12);display:flex;flex-direction:column;gap:var(--space-3)}
