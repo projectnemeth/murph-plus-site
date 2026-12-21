@@ -59,6 +59,7 @@ page = f"""<!DOCTYPE html>
 <title>Guide — Murph+</title>
 <meta name="description" content="How to use Murph+ on iPhone and Apple Watch: setting up, timing a workout, history, predictions, templates, and answers to common questions.">
 <meta name="theme-color" content="#08080A">
+<meta name="apple-itunes-app" content="app-id=6849665808">
 <link rel="canonical" href="https://murphplus.com/guide/">
 <link rel="icon" type="image/png" href="/ds/assets/app-icon-60.png">
 <link rel="apple-touch-icon" href="/ds/assets/app-icon-180.png">
@@ -111,6 +112,7 @@ page = f"""<!DOCTYPE html>
       <p class="small">© 2026 David Andrew Nemeth</p>
     </div>
     <nav aria-label="Footer">
+      <a href="https://apps.apple.com/app/murph/id6849665808">App Store</a>
       <a href="/guide/">Guide</a>
       <a href="/privacy/">Privacy policy</a>
       <a href="/support/">Support</a>

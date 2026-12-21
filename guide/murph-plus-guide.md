@@ -6,7 +6,7 @@ Murph is a 1 mile run, 100 pull-ups, 200 push-ups, 300 air squats and another 1 
 
 ## Before your first workout
 
-Install Murph+ on your iPhone. If you have an Apple Watch, the watch app installs with it; you'll find it in the watch's app list.
+Install Murph+ on your iPhone from the [App Store](https://apps.apple.com/app/murph/id6849665808). It's free and needs iOS 17 or later. If you have an Apple Watch (watchOS 10 or later), the watch app installs with it; you'll find it in the watch's app list.
 
 Murph+ asks for two permissions, each at the moment it's needed:
 
