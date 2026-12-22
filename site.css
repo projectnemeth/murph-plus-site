@@ -313,3 +313,9 @@ section{padding:var(--space-16) 0;border-bottom:var(--border-hair) solid var(--l
 .shots strong{display:block;font:var(--type-label);color:var(--text-primary);margin-bottom:4px}
 .wshots{display:grid;gap:var(--space-5);justify-items:center}
 .wshots img{width:240px;height:auto;border:8px solid var(--surface-sunken);outline:var(--border-strong) solid var(--line-strong);border-radius:56px}
+
+/* ---- quick answers -------------------------------------------------------- */
+.answers{display:grid;gap:var(--space-8)}
+@media (min-width:800px){.answers{grid-template-columns:repeat(2,1fr);gap:var(--space-8) var(--space-12)}}
+.answers h3{font:var(--type-label);font-size:18px;margin:0 0 var(--space-2);color:var(--text-primary)}
+.answers p{font:var(--type-body);color:var(--text-secondary);margin:0;max-width:52ch}

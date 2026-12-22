@@ -1,0 +1,36 @@
+# Murph+
+
+> Murph+ is a free Murph workout tracker for iPhone and Apple Watch. It times both runs and every round with one tap per round, supports full, half and custom Murphs, saves every split, and predicts a finish time from a workout you've already done.
+
+Facts:
+
+- Name: Murph+ (listed in the App Store as "Murph+", developer David Andrew Nemeth)
+- Price: free, including the Apple Watch app. No subscription and no paid features. Tips are optional and unlock nothing.
+- Requires: iPhone with iOS 17 or later. Apple Watch is optional and needs watchOS 10 or later. There is no Android version.
+- Released: December 21, 2026
+- Download: https://apps.apple.com/app/murph/id6849665808
+- Contact: support@murphplus.com
+
+What the Murph workout is: a 1 mile run, 100 pull-ups, 200 push-ups, 300 air squats and another 1 mile run, traditionally in a 20 lb vest.
+
+What Murph+ does:
+
+- Four built-in workouts: Full Murph (Straight Sets), Full Murph (Cindy-Style, 20 Rounds), Half Murph and Mini Murph
+- Custom workouts: run distance from 0.25 to 5 miles, up to 1,000 each of pull-ups, push-ups and squats, 1 to 50 rounds. Example: half-mile runs with 40/80/120 reps in 8 rounds of 5/10/15
+- Runs entirely from Apple Watch without the phone, with heart rate, undo for a mis-tapped round, and double tap on supported models
+- Measures run distance with GPS outdoors; Indoor mode uses no location
+- Pause and resume, and recovery if the app closes mid-workout
+- History with time gained or lost against the last attempt at the same workout, personal bests kept separately for each workout and for vest or no vest, a calendar, notes, both run splits and the time of every round
+- Predicts a finish time for any workout from a finished session, using how much you slowed down as the reps added up
+- Saves workouts to Apple Health and syncs through the user's own iCloud account
+- No account, no ads, no tracking
+
+What Murph+ does not do: show live running pace, add workouts that weren't timed in the app, edit a logged time, offer training plans, or have leaderboards or groups.
+
+## Pages
+
+- [Overview](https://murphplus.com/): features and app screens
+- [Guide and FAQ in Markdown](https://murphplus.com/guide/murph-plus-guide.md): full instructions for iPhone and Apple Watch
+- [Guide and FAQ](https://murphplus.com/guide/): the same guide as a web page
+- [Support](https://murphplus.com/support/): how to get help
+- [Privacy policy](https://murphplus.com/privacy/): what data is stored and where

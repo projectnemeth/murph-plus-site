@@ -4,7 +4,7 @@ The markdown file is the single source of truth (it is also copied into the
 app repo for Claude Code). Re-run after editing it:
     python3 build_guide.py /path/to/murph-plus-site
 """
-import re, sys, html
+import re, sys, html, json
 import markdown
 
 root = sys.argv[1]
@@ -24,7 +24,7 @@ intro = parts[0]
 intro = re.sub(r"^# .+\n", "", intro).strip()
 sections = [(parts[i].strip(), parts[i + 1].strip()) for i in range(1, len(parts), 2)]
 
-toc, body = [], []
+toc, body, faq = [], [], []
 n = 0
 for title, text in sections:
     sid = slug(title)
@@ -33,6 +33,7 @@ for title, text in sections:
         items = []
         for j in range(1, len(qs), 2):
             q, a = qs[j].strip(), qs[j + 1].strip()
+            faq.append({"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": markdown.markdown(a).replace('href="/', 'href="https://murphplus.com/')}})
             items.append(
                 f'<details class="faq-item" id="{slug(q)}"><summary><span>{html.escape(q)}</span>'
                 f'<span class="faq-mark" aria-hidden="true"></span></summary><div class="faq-a">{md(a)}</div></details>'
@@ -51,12 +52,14 @@ for title, text in sections:
             f'<h2 class="d-2">{html.escape(title)}</h2></div><div class="g-body">{md(text)}</div></section>'
         )
 
+ld = json.dumps({"@context": "https://schema.org", "@type": "FAQPage", "url": "https://murphplus.com/guide/", "about": {"@id": "https://murphplus.com/#app"}, "mainEntity": faq}, ensure_ascii=False).replace("</", "<\\/")
+
 page = f"""<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Guide — Murph+</title>
+<title>How to use Murph+: Murph workout tracker guide and FAQ</title>
 <meta name="description" content="How to use Murph+ on iPhone and Apple Watch: setting up, timing a workout, history, predictions, templates, and answers to common questions.">
 <meta name="theme-color" content="#08080A">
 <meta name="apple-itunes-app" content="app-id=6849665808">
@@ -67,6 +70,8 @@ page = f"""<!DOCTYPE html>
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="/ds/styles.css">
 <link rel="stylesheet" href="/site.css">
+<link rel="alternate" type="text/markdown" href="/guide/murph-plus-guide.md">
+<script type="application/ld+json">{ld}</script>
 </head>
 <body>
 <header class="site-head">
