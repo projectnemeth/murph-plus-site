@@ -3,17 +3,17 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Murph+ — A Murph tracker for iPhone and Apple Watch</title>
-<meta name="description" content="Murph+ times every part of the Murph workout on iPhone and Apple Watch, keeps an honest log of every attempt, and predicts your next finish time from your own fatigue curve.">
+<title>Murph+ — Free Murph tracker for iPhone and Apple Watch</title>
+<meta name="description" content="Free Murph workout tracker for iPhone and Apple Watch. Time a full, half or custom Murph with one tap per round, GPS runs, every split saved, and a predicted finish time.">
 <meta name="theme-color" content="#08080A">
 <meta name="apple-itunes-app" content="app-id=6849665808">
 <meta property="og:title" content="Murph+">
 <meta property="og:description" content="1 mile run, 100 pull-ups, 200 push-ups, 300 squats, 1 mile run. Timed on your wrist, logged on your phone.">
-<meta property="og:image" content="https://murphplus.com/ds/assets/app-icon-1024.png">
+<meta property="og:image" content="https://murphplus.com/img/social-card.png">
 <meta property="og:url" content="https://murphplus.com/">
 <link rel="canonical" href="https://murphplus.com/">
 <meta property="og:type" content="website">
-<meta name="twitter:card" content="summary">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" type="image/png" href="/ds/assets/app-icon-60.png">
 <link rel="apple-touch-icon" href="/ds/assets/app-icon-180.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -28,6 +28,7 @@
     <a class="wordmark" href="/" aria-label="Murph+ home">Murph<b>+</b></a>
     <nav class="nav" aria-label="Main">
       <a class="only-wide" href="#how">How it works</a>
+      <a class="only-wide" href="#templates">Custom Murphs</a>
       <a class="only-wide" href="#watch">Watch</a>
       <a class="only-wide" href="#predict">Prediction</a>
       <a href="/guide/">Guide</a>
@@ -45,12 +46,12 @@
     <div class="hero-copy">
       <span class="badge complete"><span class="dot"></span>Now on the App Store</span>
       <h1 class="display d-hero">Every<br>Murph,<br><span class="accent">logged.</span></h1>
-      <p class="lede">Murph+ times the whole workout on iPhone and Apple Watch, one tap per round. It keeps a record of every attempt that can't be edited after the fact, and predicts your next finish time from your own fatigue curve.</p>
+      <p class="lede">Time a full Murph, a half, or one you build yourself, with one tap per round on iPhone or Apple Watch. Every split is saved, and any finished Murph can predict your time for the next one.</p>
       <div class="hero-ctas">
         <a class="btn btn-primary btn-lg" href="https://apps.apple.com/app/murph/id6849665808">Get it on the App Store</a>
         <a class="btn btn-secondary btn-lg" href="#how">How it works</a>
       </div>
-      <p class="small">Free for iPhone, with an Apple Watch app. No account, no ads, no tracking.</p>
+      <p class="small">Every feature is free, including the Apple Watch app. No account, no ads, no tracking.</p>
     </div>
 
     <div class="hero-phone" aria-label="Illustration of the Murph+ live session screen, mid-workout">
@@ -115,7 +116,7 @@
       <div class="card phase">
         <span class="k">Phase 1</span>
         <h3 class="d-3">Run 1</h3>
-        <p class="body">One clock runs from your first tap to your last. Outdoors, GPS measures distance and pace.</p>
+        <p class="body">One clock runs from your first tap to your last. Outdoors, GPS measures the distance and your Watch buzzes when you've covered it. So does your iPhone, with Murph+ on screen.</p>
         <span class="act"><span class="ic ic-foot"></span>Finish run 1</span>
       </div>
       <div class="card phase">
@@ -139,9 +140,9 @@
     </div>
 
     <ul class="feats" style="margin-top:var(--space-10)">
-      <li><span class="ic ic-timer"></span><div><strong>Survives a dead app</strong><p>Session state is saved as you go and the clock is rebuilt from the start time. If the app is killed mid-workout, it offers to resume or abandon when you reopen it.</p></div></li>
+      <li><span class="ic ic-timer"></span><div><strong>Pick up where you left off</strong><p>Every tap is saved as you go. If the app closes mid-workout, open it again and tap Resume: your round count and clock are still right. Works on iPhone and Apple Watch.</p></div></li>
       <li><span class="ic ic-flag"></span><div><strong>Pause when you have to</strong><p>Paused time is kept out of your splits, so a phone call at round 9 doesn't wreck your round paces.</p></div></li>
-      <li><span class="ic ic-check"></span><div><strong>Abandoning isn't deleting</strong><p>A session you stop early stays in your history, flagged incomplete.</p></div></li>
+      <li><span class="ic ic-check"></span><div><strong>Abandoning isn't deleting</strong><p>A session you stop early stays in your history, flagged incomplete with the round you reached. It never counts as a personal best.</p></div></li>
     </ul>
   </div>
 </section>
@@ -150,9 +151,9 @@
 <section id="templates">
   <div class="wrap">
     <div class="sec-head">
-      <span class="micro">02 · Templates</span>
-      <h2 class="d-1">Straight sets,<br>Cindy, or your own.</h2>
-      <p class="lede">Four starters ship with the app. Change the run distance, the rep totals or the rounds and save it as your own. Reps per round are worked out for you.</p>
+      <span class="micro">02 · Full, half or custom</span>
+      <h2 class="d-1">Scale it down.<br>Build it up.</h2>
+      <p class="lede">You don't train for Murph by doing Murph every week. Start from one of four built-in workouts, or build your own: set the run distance, the total for each exercise and the number of rounds. Save it once and it's in your list, on your phone and your Watch.</p>
     </div>
 
     <div class="tpls">
@@ -178,10 +179,22 @@
       </div>
     </div>
 
-    <div class="banner" style="margin-top:var(--space-6);max-width:640px">
-      <span>Too many rounds to divide these reps: each exercise needs at least one rep per round. Lower the rounds or raise the reps.</span>
+    <div class="card build" aria-label="Example of a custom workout">
+      <div>
+        <span class="micro accent">Example · build your own</span>
+        <h3 class="d-3">Tuesday Murph</h3>
+        <p class="body">Short runs, 240 reps, same rhythm as the full version.</p>
+      </div>
+      <dl>
+        <div><dt>Runs</dt><dd>0.50 mi × 2</dd></div>
+        <div><dt>Pull-ups</dt><dd>40</dd></div>
+        <div><dt>Push-ups</dt><dd>80</dd></div>
+        <div><dt>Squats</dt><dd>120</dd></div>
+        <div><dt>Rounds</dt><dd>8</dd></div>
+        <div class="out"><dt>Per round</dt><dd>5 / 10 / 15</dd></div>
+      </dl>
     </div>
-    <p class="small" style="margin-top:var(--space-3)">The template editor tells you which numbers conflict and what to change.</p>
+    <p class="small" style="margin-top:var(--space-3)">Runs from 0.25 to 5 miles, up to 1,000 reps of each exercise, 1 to 50 rounds. If the numbers don't divide evenly, the editor tells you which ones to change.</p>
   </div>
 </section>
 
@@ -190,26 +203,26 @@
   <div class="wrap split flip">
     <div>
       <div class="sec-head" style="margin-bottom:var(--space-8)">
-        <span class="micro">03 · Apple Watch</span>
+        <span class="micro">03 · Apple Watch, free</span>
         <h2 class="d-1">Hands on the bar.<br>Taps on the wrist.</h2>
-        <p class="lede">Your hands are on a pull-up bar and then on the floor. Tapping a phone twenty times is the wrong tool for that. On Apple Watch, a round is one tap.</p>
+        <p class="lede">Your hands are on a pull-up bar and then on the floor. Tapping a phone twenty times is the wrong tool for that. On Apple Watch, a round is one tap, and the Watch app costs nothing.</p>
       </div>
       <ul class="feats">
-        <li><span class="ic ic-repeat"></span><div><strong>Run the whole session from the Watch</strong><p>Start runs, log rounds, pause or abandon. The Watch keeps the session; nothing is lost if your phone is in a bag across the gym.</p></div></li>
+        <li><span class="ic ic-repeat"></span><div><strong>Run the whole session from the Watch</strong><p>Pick a workout, set your vest, start. Leave your phone in the bag: the Watch keeps the session and sends it over later.</p></div></li>
+        <li><span class="ic ic-check"></span><div><strong>Undo a mis-tap</strong><p>Tapped Round Done too early? Swipe to the controls page and tap Undo last round. The clock keeps running.</p></div></li>
+        <li><span class="ic ic-dumb"></span><div><strong>Double tap for chalky hands</strong><p>On Watch models with double tap, pinch your finger and thumb twice to log a round without touching the screen.</p></div></li>
         <li><span class="ic ic-timer"></span><div><strong>Heart rate per round and per run</strong><p>Stored with the session. It stays on your Apple Watch and iPhone and in Apple Health, and never goes to iCloud.</p></div></li>
-        <li><span class="ic ic-foot"></span><div><strong>GPS distance and pace</strong><p>Choose Outdoor for live distance on both runs. Choose Indoor and location isn't used at all.</p></div></li>
-        <li><span class="ic ic-check"></span><div><strong>Counts toward your Activity rings</strong><p>Finished workouts are saved to Apple Health from the Watch or the iPhone. During a Watch workout your phone shows a live, read-only view of the session.</p></div></li>
+        <li><span class="ic ic-foot"></span><div><strong>A buzz when the run is done</strong><p>GPS shows distance covered and distance to go, then taps your wrist when you've run it. On a treadmill, choose Indoor and location isn't used at all.</p></div></li>
+        <li><span class="ic ic-check"></span><div><strong>Your phone follows along</strong><p>Prop it up and it shows the clock, round and heart rate live from the Watch. Workouts are saved to Apple Health, including ones you stop early.</p></div></li>
       </ul>
     </div>
     <div class="devices" aria-label="Illustration of Murph+ on Apple Watch">
       <div>
-        <div class="watch">
-          <span class="badge live" style="align-self:flex-start"><span class="dot tick"></span>Rounds</span>
-          <span class="t" id="watch-clock">27:14</span>
-          <div class="meta"><span>Round 13 / 20</span><span>152 BPM</span></div>
-          <span class="btnw">Round done</span>
+        <div class="wshots">
+          <img src="/img/watch-02-live.webp" width="422" height="514" alt="Murph+ on Apple Watch: round 12 of 20, 28:02 elapsed, 152 BPM, with a Round Done button" loading="lazy">
+          <img src="/img/watch-03-complete.webp" width="422" height="514" alt="Murph+ on Apple Watch after finishing: 52:10, a personal best, with both run splits and average heart rate" loading="lazy">
         </div>
-        <p class="micro" style="text-align:center;margin-top:var(--space-4)">Sample session</p>
+        <p class="micro" style="text-align:center;margin-top:var(--space-4)">Actual app screens · sample data</p>
       </div>
     </div>
   </div>
@@ -221,12 +234,13 @@
     <div>
       <div class="sec-head" style="margin-bottom:var(--space-8)">
         <span class="micro">04 · History</span>
-        <h2 class="d-1">A log you<br>can trust.</h2>
-        <p class="lede">Every attempt, newest first: total time, template, vest weight and whether you finished. Your personal best, most recent time and attempt count sit at the top, kept separately for each template and vest setting.</p>
+        <h2 class="d-1">Know if you&#39;re<br>getting faster.</h2>
+        <p class="lede">Finish, and Murph+ shows how much time you gained or lost on your last attempt at the same workout. A half never counts as your full Murph record, and a time without a vest is never compared with one in a vest.</p>
       </div>
       <ul class="feats">
         <li><span class="ic ic-cal"></span><div><strong>Calendar view</strong><p>A month grid of attempts. Filled marker for a finish, hollow for an abandoned session.</p></div></li>
-        <li><span class="ic ic-dumb"></span><div><strong>Round-by-round detail</strong><p>Both run splits and every round's time, so you can see exactly where you slowed down.</p></div></li>
+        <li><span class="ic ic-dumb"></span><div><strong>See where you slowed down</strong><p>Both runs and every round, timed and drawn as bars. With Apple Watch, average heart rate sits beside each one.</p></div></li>
+        <li><span class="ic ic-flag"></span><div><strong>Notes on every session</strong><p>Heat, sleep, new shoes. Write down what the numbers can't tell you.</p></div></li>
         <li><span class="ic ic-check"></span><div><strong>Times can't be edited</strong><p>You can delete a session logged by mistake. You can't change a time after the fact.</p></div></li>
       </ul>
     </div>
@@ -235,8 +249,8 @@
       <div style="padding:var(--space-5) var(--space-4) var(--space-4);display:flex;flex-direction:column;gap:var(--space-5)">
         <div style="display:flex;justify-content:space-between;align-items:center"><h3 class="d-3">History</h3><span class="micro">Sample</span></div>
         <div class="stats">
-          <div class="stat"><span class="micro">Best</span><span class="v">46:58</span></div>
-          <div class="stat"><span class="micro">Last</span><span class="v">46:58</span></div>
+          <div class="stat"><span class="micro">Personal best</span><span class="v">46:58</span></div>
+          <div class="stat"><span class="micro">Most recent</span><span class="v">46:58</span><span class="dl">↓1:12 vs last</span></div>
           <div class="stat"><span class="micro">Attempts</span><span class="v">7</span></div>
         </div>
       </div>
@@ -266,7 +280,7 @@
       <div class="sec-head" style="margin-bottom:var(--space-8)">
         <span class="micro">05 · Prediction</span>
         <h2 class="d-1">Your next time,<br>from your last one.</h2>
-        <p class="lede">Pick any finished session and any template. Murph+ fits a line to your seconds-per-rep as the reps pile up, so the prediction carries your own fatigue, not a flat average. Run 1 and run 2 are each predicted from your own pace on that run.</p>
+        <p class="lede">Finished a half and wondering about the full? Open the session, pick any workout, and get a predicted time. It's built from how much you slowed down as the reps piled up, plus your own pace on each run.</p>
       </div>
       <div class="formula" role="img" aria-label="Formula: seconds per rep equals a plus b times cumulative reps; predicted work time equals a times reps plus b times reps squared over two">
         <b>secPerRep</b> = a + b × cumulativeReps<br>
@@ -300,11 +314,28 @@
   </div>
 </section>
 
+<!-- SCREENS -->
+<section id="screens">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="micro">06 · The app</span>
+      <h2 class="d-1">What you&#39;ll see.</h2>
+    </div>
+    <div class="shots">
+      <figure><img src="/img/01-start.webp" width="660" height="1434" alt="Start screen: Full Murph, 20 rounds, 600 reps, outdoor run with GPS ready, and a 20 lb vest" loading="lazy"><figcaption><strong>Set it up</strong>Workout, run type and vest on one screen.</figcaption></figure>
+      <figure><img src="/img/02-live.webp" width="660" height="1434" alt="Live session: 27:52 elapsed, round 12 of 20, with a Round Done button" loading="lazy"><figcaption><strong>Get to work</strong>The clock, your round and the reps due.</figcaption></figure>
+      <figure><img src="/img/04-detail.webp" width="660" height="1434" alt="Session detail: 52:10 total, both run splits and a time for every round" loading="lazy"><figcaption><strong>Read it back</strong>Every run and round, timed.</figcaption></figure>
+      <figure><img src="/img/03-history.webp" width="660" height="1434" alt="History: personal best 52:10, 2:10 faster than the last attempt, nine attempts" loading="lazy"><figcaption><strong>Watch it drop</strong>Your best, your latest, and the gap.</figcaption></figure>
+    </div>
+    <p class="micro" style="margin-top:var(--space-5)">Actual app screens · sample data</p>
+  </div>
+</section>
+
 <!-- PRIVACY -->
 <section id="privacy">
   <div class="wrap">
     <div class="sec-head">
-      <span class="micro">06 · Privacy</span>
+      <span class="micro">07 · Privacy</span>
       <h2 class="d-1">Data not<br>collected.</h2>
       <p class="lede">Murph+ has no accounts, no servers, no analytics and no ads. Your workouts stay on your devices and, if you use iCloud, in your own private iCloud database, which only you can see.</p>
     </div>
@@ -324,7 +355,7 @@
   <div class="wrap">
     <span class="micro accent">Free on the App Store</span>
     <h2 class="display d-hero" style="font-size:clamp(48px,9vw,120px)">Next attempt<br>starts here.</h2>
-    <p class="lede">Murph+ is free on iPhone, and the Apple Watch app installs with it. Requires iOS 17 or later and watchOS 10 or later.</p>
+    <p class="lede">Murph+ is free on iPhone, and the Apple Watch app installs with it. There's no subscription; tips are optional and unlock nothing. Requires iOS 17 or later and watchOS 10 or later.</p>
     <div class="hero-ctas">
       <a class="btn btn-primary btn-lg" href="https://apps.apple.com/app/murph/id6849665808">Get it on the App Store</a>
       <a class="btn btn-secondary btn-lg" href="/guide/">Read the guide</a>
@@ -356,7 +387,7 @@
 (function () {
   if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
   var start = 27 * 60 + 14, t0 = Date.now();
-  var els = [document.getElementById('hero-clock'), document.getElementById('watch-clock')];
+  var els = [document.getElementById('hero-clock')];
   function pad(v) { return String(v).padStart(2, '0'); }
   setInterval(function () {
     var s = start + Math.floor((Date.now() - t0) / 1000);

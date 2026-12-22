@@ -295,3 +295,21 @@ section{padding:var(--space-16) 0;border-bottom:var(--border-hair) solid var(--l
 .faq-a{padding:0 0 var(--space-5)}
 .faq-a p:last-child{margin-bottom:0}
 .g-end{margin-top:var(--space-12);display:flex;flex-direction:column;gap:var(--space-3)}
+
+/* ---- custom-workout example, real app screens ---------------------------- */
+.build{margin-top:var(--space-6);display:grid;gap:var(--space-6);padding:var(--space-6)}
+.build .d-3{margin:var(--space-3) 0 var(--space-2)}
+.build dl{display:grid;grid-template-columns:repeat(2,1fr);gap:var(--space-5) var(--space-4);margin:0}
+.build dt{font:var(--type-micro);letter-spacing:var(--tracking-micro);text-transform:uppercase;color:var(--text-muted);margin-bottom:var(--space-2)}
+.build dd{margin:0;font:var(--type-metric);font-variant-numeric:tabular-nums;white-space:nowrap}
+.build .out dd{color:var(--lime-500)}
+@media (min-width:560px){.build dl{grid-template-columns:repeat(3,1fr)}}
+@media (min-width:1000px){.build{grid-template-columns:.8fr 1.2fr;align-items:center;gap:var(--space-12)}}
+.shots{display:grid;grid-auto-flow:column;grid-auto-columns:min(68vw,270px);gap:var(--space-4);overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:var(--space-3)}
+@media (min-width:1000px){.shots{grid-auto-columns:1fr;gap:var(--space-6);overflow:visible}}
+.shots figure{margin:0;scroll-snap-align:start}
+.shots img{width:100%;height:auto;border:var(--border-strong) solid var(--line-strong);border-radius:36px}
+.shots figcaption{font:var(--type-body-sm);color:var(--text-secondary);margin-top:var(--space-4)}
+.shots strong{display:block;font:var(--type-label);color:var(--text-primary);margin-bottom:4px}
+.wshots{display:grid;gap:var(--space-5);justify-items:center}
+.wshots img{width:240px;height:auto;border:8px solid var(--surface-sunken);outline:var(--border-strong) solid var(--line-strong);border-radius:56px}
