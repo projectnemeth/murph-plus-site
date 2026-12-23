@@ -233,6 +233,18 @@
   </div>
 </section>
 
+<!-- VIDEO (silent; every line is also on this page as text) -->
+<section id="video">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="micro">See it work</span>
+      <h2 class="d-1">Under a minute.</h2>
+      <p class="lede">What a Murph is, and how Murph+ keeps count of it. No sound needed.</p>
+    </div>
+    <video class="promo" controls muted loop playsinline preload="none" width="1280" height="720" poster="/img/video-wide.webp" data-wide="/video/murph-plus-wide.mp4" data-tall="/video/murph-plus-vertical.mp4" aria-label="Murph+ in 54 seconds, silent: a round is one tap, a mis-tap can be undone, the workout can run from Apple Watch, you can build your own version, every round is timed, and a Half Murph predicts your Full Murph time"><source src="/video/murph-plus-wide.mp4" type="video/mp4"></video>
+  </div>
+</section>
+
 <!-- HOW IT WORKS -->
 <section id="how">
   <div class="wrap">
@@ -546,6 +558,20 @@
     var txt = pad(Math.floor(s / 60)) + ':' + pad(s % 60);
     els.forEach(function (el) { if (el) el.textContent = txt; });
   }, 1000);
+})();
+</script>
+<script>
+(function(){
+  var v=document.querySelector('video.promo'); if(!v) return;
+  if(window.matchMedia('(max-width:719px)').matches){v.width=720;v.height=1280;v.poster='/img/video-vertical.webp';v.querySelector('source').src=v.dataset.tall;v.load();}
+  if(window.matchMedia('(prefers-reduced-motion: reduce)').matches||!('IntersectionObserver' in window)) return;
+  var stopped=false,auto=false;
+  v.addEventListener('pause',function(){if(!auto)stopped=true;auto=false;});
+  v.addEventListener('play',function(){stopped=false;});
+  new IntersectionObserver(function(e){
+    if(e[0].isIntersecting){if(!stopped&&v.paused)v.play().catch(function(){});}
+    else if(!v.paused){auto=true;v.pause();}
+  },{threshold:.4}).observe(v);
 })();
 </script>
 </body>

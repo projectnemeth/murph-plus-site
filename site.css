@@ -319,3 +319,7 @@ section{padding:var(--space-16) 0;border-bottom:var(--border-hair) solid var(--l
 @media (min-width:800px){.answers{grid-template-columns:repeat(2,1fr);gap:var(--space-8) var(--space-12)}}
 .answers h3{font:var(--type-label);font-size:18px;margin:0 0 var(--space-2);color:var(--text-primary)}
 .answers p{font:var(--type-body);color:var(--text-secondary);margin:0;max-width:52ch}
+
+/* silent promo video */
+.promo{display:block;width:100%;height:auto;aspect-ratio:16/9;border:var(--border-hair) solid var(--line-strong);border-radius:var(--radius-lg);background:var(--surface-page)}
+@media (max-width:719px){.promo{aspect-ratio:9/16;max-width:420px;margin:0 auto}}
