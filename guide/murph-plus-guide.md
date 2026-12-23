@@ -147,7 +147,7 @@ An abandoned session has no image, only the text file.
 
 ## Predict another distance
 
-On a session where you finished both runs, **Predict another distance** lets you pick any template and see a **Predicted time** for it, worked out from that session.
+On a session where you finished both runs, **Predict another distance** lets you pick any template and see a **Predicted time** for it, worked out from that session. Finish a Half Murph, for example, then pick a Full Murph to see how long the whole thing should take you.
 
 Murph+ fits a line to how your seconds per rep grew as the reps piled up, so the prediction includes your own fatigue rather than assuming you hold your opening pace. Each run is predicted from your own pace on that run. The note under the result tells you what it's based on:
 
