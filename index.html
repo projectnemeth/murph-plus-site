@@ -80,7 +80,10 @@
     "Full, half, mini and custom Murph workouts",
     "Free Apple Watch app that works without the phone",
     "GPS run distance and indoor mode",
-    "Undo last round on Apple Watch",
+    "Undo rounds on iPhone and Apple Watch",
+    "Live Activity on the iPhone Lock Screen",
+    "Share a result image or a text file",
+    "Export history as CSV or JSON",
     "Resume after the app closes mid-workout",
     "Run splits and a time for every round",
     "Time gained or lost against the last attempt",
@@ -255,7 +258,7 @@
       <div class="card phase">
         <span class="k">Phase 3</span>
         <h3 class="d-3">Run 2</h3>
-        <p class="body">The way back. Split recorded separately so you can see what the middle cost you.</p>
+        <p class="body">The way back, with its own split. End it short of the distance and Murph+ asks first, so a stray tap can't finish your workout.</p>
         <span class="act"><span class="ic ic-flag"></span>Finish run 2</span>
       </div>
       <div class="card phase">
@@ -268,6 +271,8 @@
 
     <ul class="feats" style="margin-top:var(--space-10)">
       <li><span class="ic ic-timer"></span><div><strong>Pick up where you left off</strong><p>Every tap is saved as you go. If the app closes mid-workout, open it again and tap Resume: your round count and clock are still right. Works on iPhone and Apple Watch.</p></div></li>
+      <li><span class="ic ic-repeat"></span><div><strong>Undo as many rounds as you need</strong><p>Phone got bumped in your pocket? Take rounds back one tap at a time, on iPhone or Apple Watch. The clock keeps running.</p></div></li>
+      <li><span class="ic ic-timer"></span><div><strong>On your Lock Screen</strong><p>Running it from your iPhone? Your run or round and the clock stay on the Lock Screen, so you can check without unlocking.</p></div></li>
       <li><span class="ic ic-flag"></span><div><strong>Pause when you have to</strong><p>Paused time is kept out of your splits, so a phone call at round 9 doesn't wreck your round paces.</p></div></li>
       <li><span class="ic ic-check"></span><div><strong>Abandoning isn't deleting</strong><p>A session you stop early stays in your history, flagged incomplete with the round you reached. It never counts as a personal best.</p></div></li>
     </ul>
@@ -336,8 +341,8 @@
       </div>
       <ul class="feats">
         <li><span class="ic ic-repeat"></span><div><strong>Run the whole session from the Watch</strong><p>Pick a workout, set your vest, start. Leave your phone in the bag: the Watch keeps the session and sends it over later.</p></div></li>
-        <li><span class="ic ic-check"></span><div><strong>Undo a mis-tap</strong><p>Tapped Round Done too early? Swipe to the controls page and tap Undo last round. The clock keeps running.</p></div></li>
-        <li><span class="ic ic-dumb"></span><div><strong>Double tap for chalky hands</strong><p>On Watch models with double tap, pinch your finger and thumb twice to log a round without touching the screen.</p></div></li>
+        <li><span class="ic ic-check"></span><div><strong>Undo a mis-tap</strong><p>Tapped Round Done too early? Swipe to the controls page and tap Undo last round, once for each round you want back.</p></div></li>
+        <li><span class="ic ic-dumb"></span><div><strong>Double tap for chalky hands</strong><p>On Series 9 or later, Ultra 2 or later, or SE 3, tap your finger and thumb together twice to log a round. Turn it off any time.</p></div></li>
         <li><span class="ic ic-timer"></span><div><strong>Heart rate per round and per run</strong><p>Stored with the session. It stays on your Apple Watch and iPhone and in Apple Health, and never goes to iCloud.</p></div></li>
         <li><span class="ic ic-foot"></span><div><strong>A buzz when the run is done</strong><p>GPS shows distance covered and distance to go, then taps your wrist when you've run it. On a treadmill, choose Indoor and location isn't used at all.</p></div></li>
         <li><span class="ic ic-check"></span><div><strong>Your phone follows along</strong><p>Prop it up and it shows the clock, round and heart rate live from the Watch. Workouts are saved to Apple Health, including ones you stop early.</p></div></li>
@@ -368,6 +373,7 @@
         <li><span class="ic ic-cal"></span><div><strong>Calendar view</strong><p>A month grid of attempts. Filled marker for a finish, hollow for an abandoned session.</p></div></li>
         <li><span class="ic ic-dumb"></span><div><strong>See where you slowed down</strong><p>Both runs and every round, timed and drawn as bars. With Apple Watch, average heart rate sits beside each one.</p></div></li>
         <li><span class="ic ic-flag"></span><div><strong>Notes on every session</strong><p>Heat, sleep, new shoes. Write down what the numbers can't tell you.</p></div></li>
+        <li><span class="ic ic-trend"></span><div><strong>Share it or take it with you</strong><p>Send a picture of your result, or the full workout as text for a coach or an AI app. Export your whole history whenever you want it.</p></div></li>
         <li><span class="ic ic-check"></span><div><strong>Times can't be edited</strong><p>You can delete a session logged by mistake. You can't change a time after the fact.</p></div></li>
       </ul>
     </div>
@@ -450,7 +456,7 @@
     </div>
     <div class="shots">
       <figure><img src="/img/01-start.webp" width="660" height="1434" alt="Start screen: Full Murph, 20 rounds, 600 reps, outdoor run with GPS ready, and a 20 lb vest" loading="lazy"><figcaption><strong>Set it up</strong>Workout, run type and vest on one screen.</figcaption></figure>
-      <figure><img src="/img/02-live.webp" width="660" height="1434" alt="Live session: 27:52 elapsed, round 12 of 20, with a Round Done button" loading="lazy"><figcaption><strong>Get to work</strong>The clock, your round and the reps due.</figcaption></figure>
+      <figure><img src="/img/02-live.webp" width="660" height="1434" alt="Live session: 27:50 elapsed, round 12 of 20, with a Round Done button" loading="lazy"><figcaption><strong>Get to work</strong>The clock, your round and the reps due.</figcaption></figure>
       <figure><img src="/img/04-detail.webp" width="660" height="1434" alt="Session detail: 52:10 total, both run splits and a time for every round" loading="lazy"><figcaption><strong>Read it back</strong>Every run and round, timed.</figcaption></figure>
       <figure><img src="/img/03-history.webp" width="660" height="1434" alt="History: personal best 52:10, 2:10 faster than the last attempt, nine attempts" loading="lazy"><figcaption><strong>Watch it drop</strong>Your best, your latest, and the gap.</figcaption></figure>
     </div>

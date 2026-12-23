@@ -15,6 +15,7 @@ def slug(t):
 
 def md(text):
     out = markdown.markdown(text, extensions=["sane_lists"])
+    out = re.sub(r"<h3>(.*?)</h3>", lambda m: f'<h3 id="{slug(re.sub("<[^>]+>", "", m[1]))}">{m[1]}</h3>', out)
     # Settings paths written as `code` render in the site's path style.
     return out.replace("<code>", '<span class="path">').replace("</code>", "</span>")
 

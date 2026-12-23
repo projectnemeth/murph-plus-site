@@ -8,12 +8,17 @@ Murph is a 1 mile run, 100 pull-ups, 200 push-ups, 300 air squats and another 1 
 
 Install Murph+ on your iPhone from the [App Store](https://apps.apple.com/app/murph/id6849665808). It's free and needs iOS 17 or later. If you have an Apple Watch (watchOS 10 or later), the watch app installs with it; you'll find it in the watch's app list.
 
-Murph+ asks for two permissions, each at the moment it's needed:
+Murph+ asks for two permissions for workouts, each at the moment it's needed:
 
 - **Location**, the first time you tap **Begin** with **Outdoor** selected. It measures run distance. Choose **Indoor** and it's never used.
 - **Apple Health**, when you start your first workout, so finished workouts are saved to Health and count toward your Activity rings. On Apple Watch it also reads your heart rate during the workout.
 
 You can change either later: `Settings → Privacy & Security → Location Services → Murph+` and `Settings → Health → Data Access & Devices → Murph+`. Murph+ keeps working without them; you just won't get distance or heart rate.
+
+Two more only come up if you use the feature:
+
+- **Live Activities**: the first time a workout shows on the Lock Screen, iOS asks there **Allow Live Activities from Murph+?** See [the Lock Screen](#on-the-lock-screen).
+- **Photos**, to add a picture, only if you choose **Save Image** when [sharing a result image](#share-a-workout).
 
 There's no account to create.
 
@@ -42,17 +47,39 @@ The live session screen always has one main button at the bottom, and it's alway
 3. **Round done** after each round. The screen shows which round you're on, how many are left, and the reps due this round. With straight sets there's one round, so you tap it once when all 300 squats are done.
 4. **Finish run 2** when you're done with the second run.
 
-You'll see **Logged to your history.** Tap **Done** to go back to the Start tab.
+You'll see **Logged to your history.** Tap **Done** to go back to the Start tab, or **Share result** to [send a picture of your time](#share-a-workout).
 
 The screen stays awake for the whole workout.
+
+**If you finish a run early.** Murph+ asks before it ends a run that looks too short, in case you tapped by mistake. When GPS says you've covered less than 95% of the run distance, it asks, for example, **Finish run 1 at 0.42 mi?** When it can't tell how far you've run (indoors, without location access, before GPS has a reading, or after the app was closed and reopened during the run), it always asks **Finish run 1?** Tap **Finish run 1** to end the run, or **Keep running** to carry on. Run 2 works the same way. Answer within 15 seconds and the run ends at the moment you first tapped, so the question doesn't cost you time.
+
+**Tapping twice by accident.** A second tap on the main button within 2 seconds of the last step is ignored, so one round can't be logged twice. If your second tap lands on the question about ending a run, it doesn't count as an answer: the question stays until you tap again. On iPhone, the buttons at the bottom also ignore taps for a second after a question closes.
 
 **Run distance buzz.** Outdoors, your Apple Watch buzzes when you've covered the run distance, and the screen shows **Run complete**. Your iPhone buzzes too while Murph+ is on screen. Tap **End Run** when you're done.
 
 **Pause and resume.** Tap **Pause** under the main button. The clock stops and the main button is disabled until you tap **Resume**. Paused time isn't counted.
 
+**Undo last round.** If you tapped **Round done** too early, tap **Undo last round**, below the round count. Each tap takes back one round, until there are none left, and it works while you're paused and after the app has been closed and reopened. If you're already on run 2, the button is in the middle of the screen, and Murph+ asks **Go back to the rounds?** first: run 2 starts over when you finish the last round again. Choose **Undo last round** to go back, or **Keep running**. You can't go back to run 1, or undo once the workout has ended.
+
 **Abandon.** Tap **Abandon** at the top and confirm. The session stays in your history, flagged incomplete, with a note of where you stopped. If you haven't started run 1 yet, the button says **Cancel** instead and nothing is logged.
 
-**If the app closes mid-workout.** Your progress is saved as you go. Next time you open Murph+ you'll see **Unfinished Murph**: tap **Resume** to carry on with the clock still correct, or **Abandon** to log it as incomplete.
+**If the app closes mid-workout.** Your progress is saved as you go. Next time you open Murph+ you'll see **Unfinished Murph**: tap **Resume** to carry on with the clock still correct, or **Abandon** to log it as incomplete. The clock keeps running while the app is closed, unless you had paused the workout, and the message shows the time so far.
+
+### On the Lock Screen
+
+When you start run 1 on your iPhone, the workout also appears on the Lock Screen as a Live Activity, so you can check it without unlocking. It shows:
+
+- Where you are: **Run 1**, **Round 7 of 20** (or **Straight sets**), **Run 2** or **Complete**.
+- The clock, which keeps running while the phone is locked. When you pause, it stops and says **Paused**.
+- On an outdoor run, your distance so far, updated about every 0.05 miles. In the rounds, the reps for this round. Otherwise, the name of the template.
+
+On iPhones with a Dynamic Island, the round and clock show there too while you use another app. On an iPhone with an always-on display, iOS hides the seconds while the screen is dimmed.
+
+Tap it to open Murph+. There are no buttons on it, so nothing can be pressed in your pocket. Your final time stays for 15 minutes after you finish; an abandoned workout goes right away. Heart rate is never shown.
+
+The first time, iOS asks **Allow Live Activities from Murph+?** on the Lock Screen. To turn it off or back on later, go to `Settings → Apps → Murph+ → Live Activities` (on iOS 17, `Settings → Murph+ → Live Activities`). Workouts record the same either way. If you turn it off during a workout and back on, it returns with your next workout.
+
+Workouts you run from your Apple Watch can show there too, when your iPhone is on and in reach as you start. During the runs, that one shows the template's name instead of your distance. If it doesn't appear, your workout still records on the watch as usual.
 
 ## Using Apple Watch
 
@@ -66,16 +93,24 @@ During the workout, swipe up and down to move between pages:
 
 - **Main page.** The button you'll use most: **End Run** during a run, **Round Done** during rounds. It also shows the round you're on, the reps for this round, your distance on runs and your heart rate.
 - **Clock page.** Elapsed time in large type, with the same button.
-- **Controls page.** **Pause** and **Resume**, **Undo last round** if you tapped Round Done too early, and **Abandon** (your progress so far is kept).
+- **Controls page.** **Pause** and **Resume**, **Undo last round** if you tapped Round Done too early, **Abandon** (your progress so far is kept) and the **Double tap** setting.
 - **Now Playing**, to control your music.
 
-On Apple Watch models that support double tap, you can tap your index finger and thumb together twice to press the main button without touching the screen.
+**If you end a run early,** the watch asks first, just like the iPhone: **End run at 0.42 mi?**, or **End run?** when it doesn't know the distance, which is always the case indoors. Tap **End Run** or **Keep running**. A second press of the main button within 2 seconds is ignored here too, and if you answer less than a second after pressing **End Run**, the question comes back so you can answer it again.
+
+**Undo last round** takes back one round per tap, as on iPhone. During the rounds and run 2, the button shows how many rounds are done, such as **7 / 20**. When a round is taken back, the count goes down and turns green for a moment, and the watch taps your wrist. If you're already on run 2, the watch asks **Go back to the rounds?** first.
+
+**With your wrist down,** the clock keeps running. If the watch slows the dimmed screen to save power, the clock shows whole minutes, such as **3 min**, until you raise your wrist.
+
+**Double tap.** On Apple Watch Series 9 or later, Ultra 2 or later, or SE 3, with watchOS 11 or later, you can tap your index finger and thumb together twice to press the main button without touching the screen. The first time you tap **Start**, Murph+ tells you **Double tap is on** and lets you choose **Keep it on** or **Turn it off**. To change it later, use the **Double tap** switch at the bottom of the setup screen, or at the bottom of the controls page during a workout. With the switch off, watchOS uses the gesture to scroll between pages instead; it never logs a round.
 
 When you finish, the **Complete** screen shows your run splits, rounds and average heart rate, and **Personal best** if you set one. Tap **Done**.
 
-**Your iPhone during a watch workout.** The Start tab shows **Session running on Apple Watch · Tap to follow along** instead of Begin. Tap it to watch the clock, round and heart rate live. You can't start a second workout on the phone while the watch has one running.
+**Your iPhone during a watch workout.** The Start tab shows **Session running on Apple Watch · Tap to follow along** instead of Begin. Tap it to watch the clock, round and heart rate live, and tap the back arrow to return to the Start tab. You can't start a second workout on the phone while the watch has one running, even if it's paused or out of range.
 
-**Getting the workout onto your iPhone.** The watch sends the finished workout to your phone when they're connected. With Bluetooth on and the phone nearby, it usually arrives within a minute.
+If the watch died or its workout is over, tap **Watch workout already over?** under that message, then **End workout**. The workout moves to History as stopped at the last step your iPhone received, and Begin comes back. If the watch is still recording after all, the workout comes back on the Start tab. The button only shows while your iPhone isn't hearing from the watch.
+
+**Getting the workout onto your iPhone.** The watch sends the finished workout to your phone when they're connected. With Bluetooth on and the phone nearby, it usually arrives within a minute. If you were following along on the phone, **Share result** appears there once it has.
 
 **If the watch app closes mid-workout,** opening it again shows **Workout in progress**: **Resume** to carry on, or **Discard**.
 
@@ -87,7 +122,7 @@ At the top are **Personal best**, **Most recent** and **Attempts**. They're coun
 
 Switch to **Calendar** to see a month at a time. A filled dot is a completed attempt and a hollow ring is an abandoned one. Use the arrows to change month and tap a day with a dot to open that session.
 
-If a watch workout never finished, for example because the watch died, History shows a note about it with **Move to history as abandoned**.
+If a watch workout never finished, for example because the watch died, and you didn't end it from the Start tab, History shows a note about it after 6 hours with **Move to history as abandoned**.
 
 ## Session details
 
@@ -100,6 +135,15 @@ Tap any session to open it. You'll see:
 - **Notes**: write how it felt, the weather, anything worth remembering.
 
 Logged times can't be edited. That keeps your history an honest record. If a session was logged by mistake, tap **Delete session** at the bottom. This can't be undone.
+
+## Share a workout
+
+Open a session and tap **Share workout** near the bottom, or tap **Share result** when you finish. Choose what to send, check the preview, then tap **Share** to choose where it goes. The screen closes once it's shared. If you change your mind, tap **Close**.
+
+- **Image**: a picture of your result for a message or a post, with your time, runs and rounds, reps, vest and the date. It says **Personal best** if you beat your earlier best for that template and vest setting. Heart rate, notes and location are never on it. If you choose **Save Image**, your iPhone may ask to let Murph+ add to your photos.
+- **Text file**: the full workout for a coach or an AI app, including your notes. If the session has heart rate, **Include heart rate** adds it; it's off each time you open the screen.
+
+An abandoned session has no image, only the text file.
 
 ## Predict another distance
 
@@ -133,14 +177,17 @@ The **Settings** tab has:
 
 - **Leave a tip**, if Murph+ has helped your training. Tips are optional, one-time and unlock nothing.
 - **Apple Health**: what Murph+ saves to Health and reads from it, and where to change access.
+- **Your data**: tap **Export history** to save every workout as a file. Choose **Spreadsheet** or **Complete file**, then tap **Export**.
 - **Report a Problem**: describe what went wrong and send it by email or share it. You can see exactly what's included before you send it. It never includes your workout results or health data.
 - Links to **Support** and the **Privacy Policy**.
 
 ## Your data and devices
 
-Your templates and history are stored on your devices. If you're signed in to iCloud, they also sync through your own private iCloud account, so they show up on a new or replacement iPhone. Heart rate stays on your iPhone and in Apple Health and is never synced to iCloud.
+Your templates and history are stored on your devices. If you're signed in to iCloud, they also sync through your own private iCloud account, so they show up on a new or replacement iPhone. Heart rate stays on your Apple Watch and iPhone and in Apple Health unless you include it in a file you export, and Murph+ never syncs it to iCloud.
 
-Murph+ has no accounts, no ads and no tracking, and nothing is sent to the developer. The [privacy policy](/privacy/) has the details.
+Your history is yours to take with you. **Export history** in Settings saves all of it, and **Share workout** on a session shares just that one, as a picture or a text file. The file goes only where you send it.
+
+Murph+ has no accounts, no ads and no tracking, and nothing is sent to the developer unless you send it yourself. The [privacy policy](/privacy/) has the details.
 
 ## FAQ
 
@@ -156,13 +203,25 @@ Yes. Choose **Indoor**. Your run times are recorded; distance isn't measured.
 
 Only to measure your run distance outdoors. It asks the first time you tap **Begin** with **Outdoor** selected. Only the total distance of each run is saved, never your route.
 
+### Why isn't my workout on the Lock Screen?
+
+Check `Settings → Apps → Murph+ → Live Activities` (on iOS 17, `Settings → Murph+ → Live Activities`). It appears once you start run 1. For a workout run from your Apple Watch, it appears only if your iPhone can be reached when you start; opening Murph+ on the iPhone during the workout can bring it up later, after your next step on the watch. If you swipe it away, it stays away for that workout, unless Murph+ closes and you go back to the workout.
+
 ### My GPS distance looks short or jumpy.
 
 GPS needs a clear view of the sky. Wait for **GPS ready** before you tap Begin, and expect less accuracy between tall buildings or under heavy tree cover.
 
 ### I tapped Round done too early. Can I fix it?
 
-On Apple Watch, swipe to the controls page and tap **Undo last round**. On iPhone, logged times can't be changed. If the session is badly off, abandon or delete it and start again.
+Yes, until you finish run 2. On iPhone, tap **Undo last round** in the middle of the workout screen. On Apple Watch, swipe to the controls page and tap **Undo last round**. Each tap takes back one round, so you can go back several. From run 2, Murph+ asks first, because run 2 starts over.
+
+### Why does Murph+ ask before it ends my run?
+
+So a tap by mistake doesn't end it. It asks when the run is less than 95% of the distance in your template, or when it doesn't know the distance, which is always the case indoors. The time you take to answer isn't added to your run if you answer within 15 seconds.
+
+### My Apple Watch logs rounds when I move my hand. How do I stop it?
+
+That's double tap: two quick taps of your index finger and thumb press the main button. Turn off **Double tap** at the bottom of the watch app's setup screen, or at the bottom of the controls page during a workout. If a round was logged by mistake, tap **Undo last round** on the controls page. The switch only appears on watches that have double tap (Series 9 or later, Ultra 2 or later, or SE 3) with watchOS 11 or later.
 
 ### Can I log a workout I did without the app?
 
@@ -186,7 +245,11 @@ Open Murph+ on both devices with Bluetooth on and the phone nearby; it usually a
 
 ### Does Murph+ count toward my Activity rings?
 
-Yes. Finished workouts are saved to Apple Health from your iPhone or your Apple Watch, including ones you stop early, as long as Murph+ has Health access.
+Yes. Finished workouts are saved to Apple Health from your iPhone or your Apple Watch, including ones you stop early, as long as Murph+ has Health access. When you finish a workout on either one, its last screen says **Saved to Apple Health** once it's there, or tells you if it couldn't be saved.
+
+### Do calories include my weighted vest?
+
+On iPhone, yes. New workouts are estimated from your body weight in Apple Health plus the vest weight you entered (a blank weight counts as 20 lb). On Apple Watch, Apple calculates calories and Murph+ doesn't adjust them for the vest. If Apple Health has no body weight, iPhone workouts are saved without calories.
 
 ### No heart rate or distance.
 
@@ -194,11 +257,24 @@ Check `Settings → Health → Data Access & Devices → Murph+` and `Settings �
 
 ### Will I lose my history if I get a new iPhone?
 
-Not if you're signed in to iCloud. Your templates and history sync through your private iCloud account and appear on the new phone.
+Not if you're signed in to iCloud. Your templates and history sync through your private iCloud account and appear on the new phone. The heart rate shown in your Murph+ history doesn't move across, because Murph+ keeps it out of iCloud and backups. Heart rate that was saved to Apple Health stays with your Health data.
+
+### How do I export all my workouts?
+
+Go to **Settings → Export history** and choose a format:
+
+- **Spreadsheet**: a CSV file with one row per workout. It opens in Numbers, Excel or Google Sheets.
+- **Complete file**: a JSON file with every run, round, pause and note, for other apps and tools.
+
+Tap **Export** and pick where to save or send it. The screen closes when that's done; tap **Close** to leave without exporting. Completed and abandoned sessions are included. Heart rate is left out unless you turn on **Include heart rate**, and the files don't hold calories or your route. If you're moving to another app, check what it can import first; there's no guarantee it will accept either file.
+
+### Can I get feedback on a workout from an AI app?
+
+Yes. Open the session in **History**, tap **Share workout**, choose **Text file**, then tap **Share** and send the file to the AI app you use, or save it and upload it there. It explains the workout and lists your runs, rounds, vest and notes, so you can ask things like "Where did I slow down?" Calories and your route aren't in the file, and heart rate is only there if you turn on **Include heart rate**. Whatever service you upload it to handles the file under its own terms.
 
 ### How do I delete all my data?
 
-Delete the app from your iPhone and Apple Watch. To remove the iCloud copy too, go to `Settings → [your name] → iCloud → Manage Account Storage → Murph+ → Delete Data`. Workouts saved to Apple Health stay there until you delete them in the Health app.
+Delete the app from your iPhone and Apple Watch. To remove the iCloud copy too, go to `Settings → [your name] → iCloud → Manage Account Storage → Murph+ → Delete Data`. Workouts saved to Apple Health stay there until you delete them in the Health app. Files you've exported stay wherever you sent them.
 
 ### How do tips work? Can I get a refund?
 

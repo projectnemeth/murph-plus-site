@@ -17,11 +17,14 @@ What Murph+ does:
 
 - Four built-in workouts: Full Murph (Straight Sets), Full Murph (Cindy-Style, 20 Rounds), Half Murph and Mini Murph
 - Custom workouts: run distance from 0.25 to 5 miles, up to 1,000 each of pull-ups, push-ups and squats, 1 to 50 rounds. Example: half-mile runs with 40/80/120 reps in 8 rounds of 5/10/15
-- Runs entirely from Apple Watch without the phone, with heart rate, undo for a mis-tapped round, and double tap on supported models
+- Runs entirely from Apple Watch without the phone, with heart rate and double tap on Series 9 or later, Ultra 2 or later and SE 3
 - Measures run distance with GPS outdoors; Indoor mode uses no location
+- Undoes mis-tapped rounds one at a time on iPhone and Apple Watch, and asks before ending a run that looks short
+- Shows iPhone workouts on the Lock Screen as a Live Activity
 - Pause and resume, and recovery if the app closes mid-workout
 - History with time gained or lost against the last attempt at the same workout, personal bests kept separately for each workout and for vest or no vest, a calendar, notes, both run splits and the time of every round
 - Predicts a finish time for any workout from a finished session, using how much you slowed down as the reps added up
+- Shares a result as an image, or a full workout as text for a coach or an AI app; exports the whole history as CSV or JSON
 - Saves workouts to Apple Health and syncs through the user's own iCloud account
 - No account, no ads, no tracking
 
