@@ -33,6 +33,7 @@ What Murph+ does not do: show live running pace, add workouts that weren't timed
 ## Pages
 
 - [Overview](https://murphplus.com/): features and app screens
+- [The Murph workout](https://murphplus.com/murph-workout/): ways to split the reps, round pace for a goal time, half and mini versions, scaling
 - [Guide and FAQ in Markdown](https://murphplus.com/guide/murph-plus-guide.md): full instructions for iPhone and Apple Watch
 - [Guide and FAQ](https://murphplus.com/guide/): the same guide as a web page
 - [Support](https://murphplus.com/support/): how to get help

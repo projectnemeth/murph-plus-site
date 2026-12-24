@@ -323,3 +323,11 @@ section{padding:var(--space-16) 0;border-bottom:var(--border-hair) solid var(--l
 /* silent promo video */
 .promo{display:block;width:100%;height:auto;aspect-ratio:16/9;border:var(--border-hair) solid var(--line-strong);border-radius:var(--radius-lg);background:var(--surface-page)}
 @media (max-width:719px){.promo{aspect-ratio:9/16;max-width:420px;margin:0 auto}}
+
+/* ---- tables on doc pages ---- */
+.doc .tw{overflow-x:auto;margin:0 0 var(--space-6)}
+.doc table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
+.doc caption{text-align:left;font:var(--type-label);color:var(--text-primary);padding-bottom:var(--space-3)}
+.doc table th,.doc table td{text-align:left;vertical-align:top;padding:10px 12px 10px 0;border-bottom:var(--border-hair) solid var(--line-hairline);font-family:var(--font-body,inherit);font-size:15px;line-height:1.4;color:var(--text-secondary)}
+.doc table thead th{font-size:13px;font-weight:600;color:var(--text-primary)}
+.doc table tbody th{font-weight:600;color:var(--text-primary);white-space:nowrap}
