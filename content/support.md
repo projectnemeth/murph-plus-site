@@ -73,6 +73,13 @@ your pace, the body weight in Apple Health and the vest weight you entered;
 without a body weight, the workout is saved without calories. Workouts you do
 with your Apple Watch are saved by the watch.
 
+**Why is one Murph three workouts in the Fitness app?**
+Each run is saved as a run and the rounds as Functional Strength Training, so
+your running and your strength work are counted separately. If the watch can't
+save them separately, it saves one Cross Training workout instead. Allow
+everything when Health asks on the watch; after updating to version 1.2 it asks
+once more.
+
 **How do I export my workouts?**
 For your whole history, open Settings → Export history and choose Spreadsheet
 (a CSV file with one row per workout) or Complete file (a JSON file with every

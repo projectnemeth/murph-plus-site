@@ -25,7 +25,7 @@ What Murph+ does:
 - History with time gained or lost against the last attempt at the same workout, personal bests kept separately for each workout and for vest or no vest, a calendar, notes, both run splits and the time of every round
 - Predicts a finish time for any workout from a finished session, using how much you slowed down as the reps added up and the pace of each run, counting any extra distance if you ran past the mark outdoors (for example, finish a Half Murph to get a predicted Full Murph time)
 - Shares a result as an image, or a full workout as text for a coach or an AI app; exports the whole history as CSV or JSON
-- Saves workouts to Apple Health, with heart rate, calories and run distance for Apple Watch workouts, and syncs through the user's own iCloud account
+- Saves each run to Apple Health as a run and the rounds as Functional Strength Training, with heart rate, calories and run distance for Apple Watch workouts, and syncs through the user's own iCloud account
 - No account, no ads, no tracking
 
 What Murph+ does not do: show live running pace, add workouts that weren't timed in the app, edit a logged time, offer training plans, or have leaderboards or groups.

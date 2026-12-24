@@ -11,7 +11,7 @@ Install Murph+ on your iPhone from the [App Store](https://apps.apple.com/app/mu
 Murph+ asks for two permissions for workouts, each at the moment it's needed:
 
 - **Location**, the first time you tap **Begin** with **Outdoor** selected. It measures run distance. Choose **Indoor** and it's never used.
-- **Apple Health**, when you start your first workout, so finished workouts are saved to Health and count toward your Activity rings. On Apple Watch it also reads your heart rate, distance and calories during the workout, so they're in the workout it saves.
+- **Apple Health**, when you start your first workout, so finished workouts are saved to Health and count toward your Activity rings. On Apple Watch, Health asks when you first open Murph+ there, and again after updating to version 1.2. Murph+ reads your heart rate, distance and calories during the workout and saves them with it, so allow everything on that sheet. Closing it turns off all of it, even what you allowed before; you can turn it back on in the same place as below.
 
 You can change either later: `Settings → Privacy & Security → Location Services → Murph+` and `Settings → Health → Data Access & Devices → Murph+`. Murph+ keeps working without them; you just won't get distance or heart rate.
 
@@ -248,9 +248,13 @@ Open Murph+ on both devices with Bluetooth on and the phone nearby; it usually a
 
 Yes. Finished workouts are saved to Apple Health from your iPhone or your Apple Watch, including ones you stop early, as long as Murph+ has Health access. When you finish a workout on either one, its last screen says **Saved to Apple Health** once it's there, or tells you if it couldn't be saved.
 
+### Why does one Murph show up as three workouts in Fitness?
+
+Because it is three: run 1 and run 2 are saved as **runs**, and the rounds between them as **Functional Strength Training**, each with its own time and calories, plus distance for the runs and, from Apple Watch, heart rate. If you stop early, Health gets the parts you did; a run 2 you stop within 30 seconds is left out. If the watch can't save the parts separately, for example because Murph+ may not write your health data, it saves one Cross Training workout instead. Workouts from before version 1.2 stay as they were saved.
+
 ### Do calories include my weighted vest?
 
-On iPhone, yes. New workouts are estimated from your body weight in Apple Health plus the vest weight you entered (a blank weight counts as 20 lb). On Apple Watch, Apple calculates calories and Murph+ doesn't adjust them for the vest. If a watch workout shows no calories in Fitness, check that Murph+ may read Active Energy and Resting Energy in `Settings → Health → Data Access & Devices → Murph+`. If Apple Health has no body weight, iPhone workouts are saved without calories.
+On iPhone, yes. New workouts are estimated from your body weight in Apple Health plus the vest weight you entered (a blank weight counts as 20 lb). On Apple Watch, Apple calculates calories and Murph+ doesn't adjust them for the vest. If a watch workout shows no calories in Fitness, check that Murph+ may both read and write Active Energy and Resting Energy in `Settings → Health → Data Access & Devices → Murph+`. If Apple Health has no body weight, iPhone workouts are saved without calories.
 
 ### No heart rate or distance.
 
