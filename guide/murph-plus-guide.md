@@ -11,7 +11,7 @@ Install Murph+ on your iPhone from the [App Store](https://apps.apple.com/app/mu
 Murph+ asks for two permissions for workouts, each at the moment it's needed:
 
 - **Location**, the first time you tap **Begin** with **Outdoor** selected. It measures run distance. Choose **Indoor** and it's never used.
-- **Apple Health**, when you start your first workout, so finished workouts are saved to Health and count toward your Activity rings. On Apple Watch it also reads your heart rate during the workout.
+- **Apple Health**, when you start your first workout, so finished workouts are saved to Health and count toward your Activity rings. On Apple Watch it also reads your heart rate, distance and calories during the workout, so they're in the workout it saves.
 
 You can change either later: `Settings → Privacy & Security → Location Services → Murph+` and `Settings → Health → Data Access & Devices → Murph+`. Murph+ keeps working without them; you just won't get distance or heart rate.
 
@@ -106,9 +106,9 @@ During the workout, swipe up and down to move between pages:
 
 When you finish, the **Complete** screen shows your run splits, rounds and average heart rate, and **Personal best** if you set one. Tap **Done**.
 
-**Your iPhone during a watch workout.** The Start tab shows **Session running on Apple Watch · Tap to follow along** instead of Begin. Tap it to watch the clock, round and heart rate live, and tap the back arrow to return to the Start tab. You can't start a second workout on the phone while the watch has one running, even if it's paused or out of range.
+**Your iPhone during a watch workout.** A large card at the top of the Start tab says **Running on Apple Watch**, with the run or round you're on and the clock. Tap **Follow along** to watch the clock, round and heart rate live, and tap the back arrow to return to the Start tab. The rest of the Start tab is grayed out until the watch workout ends, because you can't start a second workout on the phone while the watch has one running. History and Settings work as usual. If you pause on the watch, the card says **Paused on Apple Watch** and its clock stops.
 
-If the watch died or its workout is over, tap **Watch workout already over?** under that message, then **End workout**. The workout moves to History as stopped at the last step your iPhone received, and Begin comes back. If the watch is still recording after all, the workout comes back on the Start tab. The button only shows while your iPhone isn't hearing from the watch.
+If your iPhone hears nothing from the watch for about a minute, the card changes to **Can't reach Apple Watch** and shows the last round it knows about. The watch may still be recording. If the watch died or its workout is over, tap **Watch workout already over?** on the card, then **End workout**. The workout moves to History as stopped at the last step your iPhone received, and Begin comes back. If the watch is still recording after all, the workout comes back on the Start tab. The button only shows while your iPhone isn't hearing from the watch. If the watch was paused, the card still says **Paused on Apple Watch**, with the same button.
 
 **Getting the workout onto your iPhone.** The watch sends the finished workout to your phone when they're connected. With Bluetooth on and the phone nearby, it usually arrives within a minute. If you were following along on the phone, **Share result** appears there once it has.
 
@@ -149,7 +149,7 @@ An abandoned session has no image, only the text file.
 
 On a session where you finished both runs, **Predict another distance** lets you pick any template and see a **Predicted time** for it, worked out from that session. Finish a Half Murph, for example, then pick a Full Murph to see how long the whole thing should take you.
 
-Murph+ fits a line to how your seconds per rep grew as the reps piled up, so the prediction includes your own fatigue rather than assuming you hold your opening pace. Each run is predicted from your own pace on that run. The note under the result tells you what it's based on:
+Murph+ fits a line to how your seconds per rep grew as the reps piled up, so the prediction includes your own fatigue rather than assuming you hold your opening pace. Each run is predicted from your own pace on that run, using the distance you really ran if GPS measured it and it was more than 5% longer than the template's. A run that measures shorter counts as the template's distance, because GPS can start late or drop out. The note under the result tells you what it's based on:
 
 - **Based on this session's fatigue curve.**: the full method, used when the session has enough rounds.
 - **Based on this session's flat average pace**: used for straight sets, which have no round-by-round data to fit, or when the round times don't extend sensibly to the workout you picked.
@@ -175,6 +175,7 @@ Templates sync to your Apple Watch, so the watch shows the same list.
 
 The **Settings** tab has:
 
+- **About Murph**: who the workout is named for. **Read his story** and **Visit the foundation** open the LT Michael P. Murphy Memorial Scholarship Foundation's website.
 - **Leave a tip**, if Murph+ has helped your training. Tips are optional, one-time and unlock nothing.
 - **Apple Health**: what Murph+ saves to Health and reads from it, and where to change access.
 - **Your data**: tap **Export history** to save every workout as a file. Choose **Spreadsheet** or **Complete file**, then tap **Export**.
@@ -249,7 +250,7 @@ Yes. Finished workouts are saved to Apple Health from your iPhone or your Apple 
 
 ### Do calories include my weighted vest?
 
-On iPhone, yes. New workouts are estimated from your body weight in Apple Health plus the vest weight you entered (a blank weight counts as 20 lb). On Apple Watch, Apple calculates calories and Murph+ doesn't adjust them for the vest. If Apple Health has no body weight, iPhone workouts are saved without calories.
+On iPhone, yes. New workouts are estimated from your body weight in Apple Health plus the vest weight you entered (a blank weight counts as 20 lb). On Apple Watch, Apple calculates calories and Murph+ doesn't adjust them for the vest. If a watch workout shows no calories in Fitness, check that Murph+ may read Active Energy and Resting Energy in `Settings → Health → Data Access & Devices → Murph+`. If Apple Health has no body weight, iPhone workouts are saved without calories.
 
 ### No heart rate or distance.
 

@@ -1,6 +1,6 @@
 # Murph+ Privacy Policy
 
-*Effective December 22, 2026*
+*Effective December 24, 2026*
 
 Murph+ is developed by David Andrew Nemeth. This policy explains what the app does
 with information about you. The short version: **Murph+ collects nothing
@@ -28,9 +28,9 @@ To work, Murph+ uses some information **on your iPhone and Apple Watch**:
   iCloud, they are also kept in your private iCloud database (see "iCloud sync"
   below).
 - **Health data (Apple Watch).** With your permission, Murph+ reads your heart
-  rate and distance during a workout, so they are recorded in the finished
-  workout it saves to Apple Health, where it can count toward your Activity
-  rings. Heart rate is also shown live and in your workout history on your
+  rate, distance and calories burned during a workout, so they are recorded in
+  the finished workout it saves to Apple Health, where it can count toward your
+  Activity rings. Distance is recorded during the two runs only. Heart rate is also shown live and in your workout history on your
   devices.
 - **Health data (iPhone).** With your permission, Murph+ saves the workouts
   you do with your iPhone to Apple Health, including ones you stop early: the
@@ -66,8 +66,8 @@ us. Your body weight never leaves your devices. Your heart rate leaves them
 only if you turn on **Include heart rate** and share the file you export (see
 "Exporting your workouts" below). Murph+ never sends either one to iCloud or
 anywhere else on its own. Workouts Murph+ saves to Apple Health go only to
-Apple Health on your device. The distance your Apple Watch reads from Apple
-Health goes only into the workout saved to Apple Health. The run distances in
+Apple Health on your device. The distance and calories your Apple Watch reads
+from Apple Health go only into the workout saved to Apple Health. The run distances in
 your Murph+ history are measured by Murph+ itself with GPS; those, like your
 times, are recorded with the workout and, if you use iCloud, kept in your
 private iCloud database. Murph+ never stores anything it reads from Apple

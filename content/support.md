@@ -22,7 +22,9 @@ the watch.
 
 **My iPhone says a session is running on Apple Watch, but it's over.**
 The watch may have died or lost its connection before it could tell your iPhone.
-On the Start tab, tap "Watch workout already over?", then End workout. It moves
+On the Start tab, the card at the top says "Can't reach Apple Watch"
+(or "Paused on Apple Watch", if it was paused). Tap "Watch
+workout already over?" on it, then End workout. It moves
 to History as stopped at the last step your iPhone received, and you can start a
 new workout. If the watch is still recording, the workout comes back on the
 Start tab.

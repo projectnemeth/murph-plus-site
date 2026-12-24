@@ -130,6 +130,7 @@ page = f"""<!DOCTYPE html>
     </div>
     <nav aria-label="Footer">
       <a href="https://apps.apple.com/app/murph/id6849665808">App Store</a>
+      <a href="/murph-workout/">Murph workout</a>
       <a href="/guide/">Guide</a>
       <a href="/privacy/">Privacy policy</a>
       <a href="/support/">Support</a>
