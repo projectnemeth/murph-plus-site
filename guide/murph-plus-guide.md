@@ -246,7 +246,7 @@ Open Murph+ on both devices with Bluetooth on and the phone nearby; it usually a
 
 ### Does Murph+ count toward my Activity rings?
 
-Yes. Finished workouts are saved to Apple Health from your iPhone or your Apple Watch, including ones you stop early, as long as Murph+ has Health access. When you finish a workout on either one, its last screen says **Saved to Apple Health** once it's there, or tells you if it couldn't be saved.
+Yes. Finished workouts are saved to Apple Health from your iPhone or your Apple Watch, including ones you stop early, as long as Murph+ has Health access. When you finish a workout on either one, its last screen says **Saved to Apple Health** once it's there, or tells you if it couldn't be saved. If a watch workout wasn't fully saved, Murph+ tries again the next time you open it on the watch.
 
 ### Why does one Murph show up as three workouts in Fitness?
 
